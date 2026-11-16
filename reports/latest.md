@@ -1,11 +1,11 @@
 # Model catalog audit
 
-Checked: 2026-11-13T06:34:35.690029+00:00
+Checked: 2026-11-16T06:50:53.261191+00:00
 
 Listing/pricing audit only; no inference calls, quality ranking, entitlement test or automatic routing changes.
 
-- nous: 400 listed; 3 advertised zero-cost text tokens
-- openrouter: 475 listed; 18 advertised zero-cost text tokens
+- nous: 399 listed; 3 advertised zero-cost text tokens
+- openrouter: 468 listed; 17 advertised zero-cost text tokens
 
 | Config path | Provider | Model | Status |
 |---|---|---|---|
