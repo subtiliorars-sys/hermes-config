@@ -22,6 +22,18 @@ The installer asks `hermes config path` for the active destination; use `--home 
 
 Ollama routes are included only if localhost:11434 is reachable and the exact model is installed. `--no-local` excludes them. The source workstation's private-IP proxy preset is intentionally excluded. Existing unrelated presets are retained.
 
+## Gmail access on a new workstation
+
+If you want Hermes to search your Gmail, use the hosted Gmail connector. After signing in to the intended Nous Portal account, check the connection from the new terminal:
+
+```sh
+hermes connectors accounts gmail
+```
+
+If the intended Gmail account is already connected, reuse it. If it is listed but expired, run `hermes connectors connect gmail --reconnect` (add `--alias NAME` for a named account). If it isn't listed, run `hermes connectors connect gmail`. Open the authorization link the command prints and approve the correct Google account in your browser. Run `hermes connectors accounts gmail` again to verify the account. Then start a fresh Hermes chat and ask it to search Gmail for a known message without sending or changing anything. Account status alone does not verify that the new session can search mail.
+
+The model routing installer does not connect Gmail. Never copy Gmail passwords, OAuth tokens, or mailbox contents into this repo or paste credentials into chat. On a shared or employer-managed machine, connect personal Gmail only if permitted.
+
 ## Current exported setup
 
 - Primary and delegated agents: `openai/gpt-6-astra`, provider `nous`.
