@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T06:48:04.142615+00:00",
+  "checked_at": "2026-12-11T06:44:00.951705+00:00",
   "configured_routes": [
     {
       "advertised_free": false,
@@ -294,8 +294,8 @@
   "kind": "catalog-audit-not-inference-benchmark",
   "providers": {
     "nous": {
-      "count": 404,
-      "free_count": 2,
+      "count": 414,
+      "free_count": 1,
       "models": [
         {
           "advertised_free": false,
@@ -424,7 +424,8 @@
           "pricing": {
             "completion": "0.0000030000",
             "input_cache_read": "0.0000000300",
-            "prompt": "0.0000010000"
+            "prompt": "0.0000010000",
+            "web_search": "0.0120000000"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -459,7 +460,8 @@
           "pricing": {
             "completion": "0.0000033000",
             "input_cache_read": "0.0000000330",
-            "prompt": "0.0000011000"
+            "prompt": "0.0000011000",
+            "web_search": "0.0120000000"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -469,6 +471,38 @@
             "max_tokens",
             "min_p",
             "parallel_tool_calls",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 1048576,
+          "id": "amazon/ergo-1.0:tee",
+          "input_modalities": [
+            "text"
+          ],
+          "pricing": {
+            "completion": "0.0000023850",
+            "input_cache_read": "0.0000000256",
+            "prompt": "0.0000007650"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
             "presence_penalty",
             "reasoning",
             "repetition_penalty",
@@ -553,28 +587,6 @@
         },
         {
           "advertised_free": false,
-          "context_length": 1000000,
-          "id": "amazon/nova-premier-v1",
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "pricing": {
-            "completion": "0.0000125000",
-            "input_cache_read": "0.0000006250",
-            "prompt": "0.0000025000"
-          },
-          "supported_parameters": [
-            "max_tokens",
-            "stop",
-            "temperature",
-            "tools",
-            "top_k",
-            "top_p"
-          ]
-        },
-        {
-          "advertised_free": false,
           "context_length": 300000,
           "id": "amazon/nova-pro-v1",
           "input_modalities": [
@@ -644,16 +656,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000400000",
-            "input_cache_read": "0.0000008000",
-            "input_cache_write": "0.0000100000",
-            "original": {
-              "completion": "0.0000500000",
-              "input_cache_read": "0.0000010000",
-              "input_cache_write": "0.0000125000",
-              "prompt": "0.0000100000"
-            },
-            "prompt": "0.0000080000"
+            "completion": "0.0000500000",
+            "input_cache_read": "0.0000010000",
+            "input_cache_write": "0.0000125000",
+            "prompt": "0.0000100000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -677,16 +683,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000400000",
-            "input_cache_read": "0.0000002000",
-            "input_cache_write": "0.0000100000",
-            "original": {
-              "completion": "0.0000500000",
-              "input_cache_read": "0.0000002500",
-              "input_cache_write": "0.0000125000",
-              "prompt": "0.0000100000"
-            },
-            "prompt": "0.0000080000"
+            "completion": "0.0000500000",
+            "input_cache_read": "0.0000002500",
+            "input_cache_write": "0.0000125000",
+            "prompt": "0.0000100000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -711,12 +711,12 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000200000",
-            "input_cache_read": "0.0000001000",
-            "input_cache_write": "0.0000050000",
+            "completion": "0.0000250000",
+            "input_cache_read": "0.0000001250",
+            "input_cache_write": "0.0000062500",
             "input_cache_write_1h": "0.00001",
-            "prompt": "0.0000040000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000050000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -740,16 +740,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000320000",
-            "input_cache_read": "0.0000001600",
-            "input_cache_write": "0.0000080000",
-            "original": {
-              "completion": "0.0000400000",
-              "input_cache_read": "0.0000002000",
-              "input_cache_write": "0.0000100000",
-              "prompt": "0.0000080000"
-            },
-            "prompt": "0.0000064000"
+            "completion": "0.0000400000",
+            "input_cache_read": "0.0000002000",
+            "input_cache_write": "0.0000100000",
+            "prompt": "0.0000080000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -774,12 +768,12 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000160000",
-            "input_cache_read": "0.0000000800",
-            "input_cache_write": "0.0000040000",
+            "completion": "0.0000200000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000050000",
             "input_cache_write_1h": "0.000008",
-            "prompt": "0.0000032000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000040000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -804,19 +798,12 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000040000",
-            "input_cache_read": "0.0000000800",
-            "input_cache_write": "0.0000010000",
+            "completion": "0.0000050000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000012500",
             "input_cache_write_1h": "0.000002",
-            "original": {
-              "completion": "0.0000050000",
-              "input_cache_read": "0.0000001000",
-              "input_cache_write": "0.0000012500",
-              "prompt": "0.0000010000",
-              "web_search": "0.0100000000"
-            },
-            "prompt": "0.0000008000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000010000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -842,16 +829,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000004000",
-            "input_cache_read": "0.0000000080",
-            "input_cache_write": "0.0000001000",
-            "original": {
-              "completion": "0.0000005000",
-              "input_cache_read": "0.0000000100",
-              "input_cache_write": "0.0000001250",
-              "prompt": "0.0000001000"
-            },
-            "prompt": "0.0000000800"
+            "completion": "0.0000005000",
+            "input_cache_read": "0.0000000100",
+            "input_cache_write": "0.0000001250",
+            "prompt": "0.0000001000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -876,22 +857,22 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000002000",
-            "input_cache_read": "0.0000000040",
-            "input_cache_write": "0.0000000500",
+            "completion": "0.0000002500",
+            "input_cache_read": "0.0000000050",
+            "input_cache_write": "0.0000000625",
             "input_cache_write_1h": "0.0000001",
             "overrides": [
               {
-                "completion": "0.0000010000",
-                "input_cache_read": "0.0000000200",
-                "input_cache_write": "0.0000002500",
-                "input_cache_write_1h": "0.0000004000",
+                "completion": "0.00000125",
+                "input_cache_read": "0.000000025",
+                "input_cache_write": "0.0000003125",
+                "input_cache_write_1h": "0.0000005",
                 "min_prompt_tokens": 100000,
-                "prompt": "0.0000002000"
+                "prompt": "0.00000025"
               }
             ],
-            "prompt": "0.0000000400",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000000500",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -916,12 +897,12 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000600000",
-            "input_cache_read": "0.0000012000",
-            "input_cache_write": "0.0000150000",
+            "completion": "0.0000750000",
+            "input_cache_read": "0.0000015000",
+            "input_cache_write": "0.0000187500",
             "input_cache_write_1h": "0.00003",
-            "prompt": "0.0000120000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000150000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -945,12 +926,12 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000200000",
-            "input_cache_read": "0.0000004000",
-            "input_cache_write": "0.0000050000",
+            "completion": "0.0000250000",
+            "input_cache_read": "0.0000005000",
+            "input_cache_write": "0.0000062500",
             "input_cache_write_1h": "0.00001",
-            "prompt": "0.0000040000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000050000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -977,12 +958,12 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000200000",
-            "input_cache_read": "0.0000004000",
-            "input_cache_write": "0.0000050000",
+            "completion": "0.0000250000",
+            "input_cache_read": "0.0000005000",
+            "input_cache_write": "0.0000062500",
             "input_cache_write_1h": "0.00001",
-            "prompt": "0.0000040000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000050000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -1011,12 +992,12 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000200000",
-            "input_cache_read": "0.0000004000",
-            "input_cache_write": "0.0000050000",
+            "completion": "0.0000250000",
+            "input_cache_read": "0.0000005000",
+            "input_cache_write": "0.0000062500",
             "input_cache_write_1h": "0.00001",
-            "prompt": "0.0000040000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000050000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -1041,16 +1022,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000200000",
-            "input_cache_read": "0.0000004000",
-            "input_cache_write": "0.0000050000",
-            "original": {
-              "completion": "0.0000250000",
-              "input_cache_read": "0.0000005000",
-              "input_cache_write": "0.0000062500",
-              "prompt": "0.0000050000"
-            },
-            "prompt": "0.0000040000"
+            "completion": "0.0000250000",
+            "input_cache_read": "0.0000005000",
+            "input_cache_write": "0.0000062500",
+            "prompt": "0.0000050000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -1074,16 +1049,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000200000",
-            "input_cache_read": "0.0000004000",
-            "input_cache_write": "0.0000050000",
-            "original": {
-              "completion": "0.0000250000",
-              "input_cache_read": "0.0000005000",
-              "input_cache_write": "0.0000062500",
-              "prompt": "0.0000050000"
-            },
-            "prompt": "0.0000040000"
+            "completion": "0.0000250000",
+            "input_cache_read": "0.0000005000",
+            "input_cache_write": "0.0000062500",
+            "prompt": "0.0000050000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -1107,16 +1076,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000160000",
-            "input_cache_read": "0.0000001600",
-            "input_cache_write": "0.0000040000",
-            "original": {
-              "completion": "0.0000200000",
-              "input_cache_read": "0.0000002000",
-              "input_cache_write": "0.0000050000",
-              "prompt": "0.0000040000"
-            },
-            "prompt": "0.0000032000"
+            "completion": "0.0000200000",
+            "input_cache_read": "0.0000002000",
+            "input_cache_write": "0.0000050000",
+            "prompt": "0.0000040000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -1141,12 +1104,12 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000000800",
-            "input_cache_write": "0.0000020000",
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000025000",
             "input_cache_write_1h": "0.000004",
-            "prompt": "0.0000016000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000020000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -1171,12 +1134,12 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000100000",
-            "input_cache_read": "0.0000002000",
-            "input_cache_write": "0.0000025000",
+            "completion": "0.0000125000",
+            "input_cache_read": "0.0000002500",
+            "input_cache_write": "0.0000031250",
             "input_cache_write_1h": "0.000005",
-            "prompt": "0.0000020000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000025000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -1201,22 +1164,12 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000120000",
-            "input_cache_read": "0.0000002400",
-            "input_cache_write": "0.0000030000",
+            "completion": "0.0000150000",
+            "input_cache_read": "0.0000003000",
+            "input_cache_write": "0.0000037500",
             "input_cache_write_1h": "0.000006",
-            "overrides": [
-              {
-                "completion": "0.0000180000",
-                "input_cache_read": "0.0000004800",
-                "input_cache_write": "0.0000060000",
-                "input_cache_write_1h": "0.0000096000",
-                "min_prompt_tokens": 200000,
-                "prompt": "0.0000048000"
-              }
-            ],
-            "prompt": "0.0000024000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000030000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -1242,12 +1195,12 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000120000",
-            "input_cache_read": "0.0000002400",
-            "input_cache_write": "0.0000030000",
+            "completion": "0.0000150000",
+            "input_cache_read": "0.0000003000",
+            "input_cache_write": "0.0000037500",
             "input_cache_write_1h": "0.000006",
-            "prompt": "0.0000024000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000030000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -1275,16 +1228,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000001600",
-            "input_cache_write": "0.0000020000",
-            "original": {
-              "completion": "0.0000100000",
-              "input_cache_read": "0.0000002000",
-              "input_cache_write": "0.0000025000",
-              "prompt": "0.0000020000"
-            },
-            "prompt": "0.0000016000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000002000",
+            "input_cache_write": "0.0000025000",
+            "prompt": "0.0000020000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -1308,16 +1255,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000000800",
-            "input_cache_write": "0.0000020000",
-            "original": {
-              "completion": "0.0000100000",
-              "input_cache_read": "0.0000001000",
-              "input_cache_write": "0.0000025000",
-              "prompt": "0.0000020000"
-            },
-            "prompt": "0.0000016000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000025000",
+            "prompt": "0.0000020000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -1342,12 +1283,12 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000040000",
-            "input_cache_read": "0.0000000400",
-            "input_cache_write": "0.0000010000",
+            "completion": "0.0000050000",
+            "input_cache_read": "0.0000000500",
+            "input_cache_write": "0.0000012500",
             "input_cache_write_1h": "0.000002",
-            "prompt": "0.0000008000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000010000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -1797,7 +1738,6 @@
             "frequency_penalty",
             "include_reasoning",
             "logit_bias",
-            "logprobs",
             "max_tokens",
             "min_p",
             "presence_penalty",
@@ -1811,7 +1751,6 @@
             "tool_choice",
             "tools",
             "top_k",
-            "top_logprobs",
             "top_p"
           ]
         },
@@ -2048,9 +1987,9 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000044000",
+            "completion": "0.0000020000",
             "input_cache_read": "0.0000003000",
-            "prompt": "0.0000003000"
+            "prompt": "0.0000005500"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -3541,6 +3480,62 @@
         },
         {
           "advertised_free": false,
+          "context_length": 65536,
+          "id": "google/gemini-nano-banana-2.1:batch",
+          "input_modalities": [
+            "image",
+            "text"
+          ],
+          "pricing": {
+            "completion": "0.0000037500",
+            "image_output": "0.000015",
+            "input_cache_read": "0.0000000750",
+            "input_cache_write": "0.0000000000",
+            "prompt": "0.0000007500",
+            "web_search": "0.0140000000"
+          },
+          "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "seed",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 131072,
+          "id": "google/gemini-nano-banana-3",
+          "input_modalities": [
+            "image",
+            "text"
+          ],
+          "pricing": {
+            "completion": "0.0000075000",
+            "image_output": "0.00003",
+            "prompt": "0.0000015000",
+            "web_search": "0.0140000000"
+          },
+          "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "seed",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
           "context_length": 131072,
           "id": "google/gemma-3-12b-it",
           "input_modalities": [
@@ -3611,9 +3606,9 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.0000003000",
-            "input_cache_read": "0.0000000500",
-            "prompt": "0.0000000900"
+            "completion": "0.0000001206",
+            "input_cache_read": "0.0000000092",
+            "prompt": "0.0000000329"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -3623,6 +3618,40 @@
             "max_completion_tokens",
             "max_tokens",
             "min_p",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 262144,
+          "id": "google/gemma-4-26b-a4b-it:tee",
+          "input_modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "pricing": {
+            "completion": "0.0000001590",
+            "input_cache_read": "0.0000000117",
+            "prompt": "0.0000000433"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
             "presence_penalty",
             "reasoning",
             "repetition_penalty",
@@ -3659,6 +3688,40 @@
             "max_completion_tokens",
             "max_tokens",
             "min_p",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 131072,
+          "id": "google/gemma-4-31b-it:tee",
+          "input_modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "pricing": {
+            "completion": "0.0000002960",
+            "input_cache_read": "0.0000000566",
+            "prompt": "0.0000000960"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
             "presence_penalty",
             "reasoning",
             "repetition_penalty",
@@ -3838,6 +3901,41 @@
         },
         {
           "advertised_free": false,
+          "context_length": 1048576,
+          "id": "inclusionai/ling-3.2-flash",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "pricing": {
+            "completion": "0.0000009000",
+            "input_cache_read": "0.0000000600",
+            "prompt": "0.0000003000"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logit_bias",
+            "logprobs",
+            "max_tokens",
+            "min_p",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
           "context_length": 131072,
           "id": "inclusionai/lingsante-3.1-air-vl",
           "input_modalities": [
@@ -3845,9 +3943,9 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000001800",
-            "input_cache_read": "0.0000000120",
-            "prompt": "0.0000000600"
+            "completion": "0.0000003600",
+            "input_cache_read": "0.0000000240",
+            "prompt": "0.0000001200"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -4166,7 +4264,9 @@
           "pricing": {
             "completion": "0.0000005000",
             "input_cache_read": "0.0000000040",
-            "prompt": "0.0000001000"
+            "input_cache_write": "0.0000001250",
+            "prompt": "0.0000001000",
+            "web_search": "0.0025000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -4369,8 +4469,7 @@
           "pricing": {
             "completion": "0.0000200000",
             "input_cache_read": "0.0000002000",
-            "prompt": "0.0000040000",
-            "web_search": "0.0025000000"
+            "prompt": "0.0000040000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -4774,6 +4873,7 @@
             "temperature",
             "tool_choice",
             "tools",
+            "top_k",
             "top_p"
           ]
         },
@@ -5021,7 +5121,7 @@
         },
         {
           "advertised_free": false,
-          "context_length": 256000,
+          "context_length": 131072,
           "id": "mistralai/mistral-small-3.2-24b-instruct",
           "input_modalities": [
             "image",
@@ -5509,9 +5609,9 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000021500",
-            "input_cache_read": "0.0000001000",
-            "prompt": "0.0000005000"
+            "completion": "0.0000012000",
+            "input_cache_read": "0.0000000600",
+            "prompt": "0.0000003000"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -5538,15 +5638,15 @@
         },
         {
           "advertised_free": false,
-          "context_length": 262144,
+          "context_length": 1048576,
           "id": "nvidia/nemotron-3.5-lightning",
           "input_modalities": [
             "text"
           ],
           "pricing": {
-            "completion": "0.0000001600",
-            "input_cache_read": "0.0000000300",
-            "prompt": "0.0000000600"
+            "completion": "0.0000001000",
+            "input_cache_read": "0.0000000050",
+            "prompt": "0.0000000250"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -5616,10 +5716,10 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000064000",
-            "input_cache_read": "0.0000004000",
-            "prompt": "0.0000016000",
-            "web_search": "0.0080000000"
+            "completion": "0.0000080000",
+            "input_cache_read": "0.0000005000",
+            "prompt": "0.0000020000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -5643,10 +5743,10 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000012800",
-            "input_cache_read": "0.0000000800",
-            "prompt": "0.0000003200",
-            "web_search": "0.0080000000"
+            "completion": "0.0000016000",
+            "input_cache_read": "0.0000001000",
+            "prompt": "0.0000004000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -5670,9 +5770,9 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000003200",
-            "input_cache_read": "0.0000000240",
-            "prompt": "0.0000000800"
+            "completion": "0.0000004000",
+            "input_cache_read": "0.0000000300",
+            "prompt": "0.0000001000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -5695,9 +5795,9 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000010000",
-            "prompt": "0.0000020000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000012500",
+            "prompt": "0.0000025000"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -5729,8 +5829,8 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000120000",
-            "prompt": "0.0000040000"
+            "completion": "0.0000150000",
+            "prompt": "0.0000050000"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -5760,9 +5860,9 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000010000",
-            "prompt": "0.0000020000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000012500",
+            "prompt": "0.0000025000"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -5794,9 +5894,9 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000010000",
-            "prompt": "0.0000020000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000012500",
+            "prompt": "0.0000025000"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -5827,9 +5927,9 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000004800",
-            "input_cache_read": "0.0000000600",
-            "prompt": "0.0000001200"
+            "completion": "0.0000006000",
+            "input_cache_read": "0.0000000750",
+            "prompt": "0.0000001500"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -5861,9 +5961,9 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000004800",
-            "input_cache_read": "0.0000000600",
-            "prompt": "0.0000001200"
+            "completion": "0.0000006000",
+            "input_cache_read": "0.0000000750",
+            "prompt": "0.0000001500"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -5894,10 +5994,10 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000001000",
-            "prompt": "0.0000010000",
-            "web_search": "0.0080000000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000001250",
+            "prompt": "0.0000012500",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -5923,10 +6023,10 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000016000",
-            "input_cache_read": "0.0000000200",
-            "prompt": "0.0000002000",
-            "web_search": "0.0080000000"
+            "completion": "0.0000020000",
+            "input_cache_read": "0.0000000250",
+            "prompt": "0.0000002500",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -5952,10 +6052,10 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000003200",
-            "input_cache_read": "0.0000000040",
-            "prompt": "0.0000000400",
-            "web_search": "0.0080000000"
+            "completion": "0.0000004000",
+            "input_cache_read": "0.0000000050",
+            "prompt": "0.0000000500",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -5981,10 +6081,10 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000001600",
-            "input_cache_read": "0.0000000020",
-            "prompt": "0.0000000200",
-            "web_search": "0.0080000000"
+            "completion": "0.0000002000",
+            "input_cache_read": "0.0000000025",
+            "prompt": "0.0000000250",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6009,9 +6109,9 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000960000",
-            "prompt": "0.0000120000",
-            "web_search": "0.0080000000"
+            "completion": "0.0001200000",
+            "prompt": "0.0000150000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6036,10 +6136,10 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000001000",
-            "prompt": "0.0000010000",
-            "web_search": "0.0080000000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000001250",
+            "prompt": "0.0000012500",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6064,9 +6164,9 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000001040",
-            "prompt": "0.0000010000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000001300",
+            "prompt": "0.0000012500"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6090,9 +6190,9 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000001000",
-            "prompt": "0.0000010000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000001250",
+            "prompt": "0.0000012500"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6116,9 +6216,9 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000016000",
-            "input_cache_read": "0.0000000240",
-            "prompt": "0.0000002000"
+            "completion": "0.0000020000",
+            "input_cache_read": "0.0000000300",
+            "prompt": "0.0000002500"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6143,10 +6243,10 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000112000",
-            "input_cache_read": "0.0000001400",
-            "prompt": "0.0000014000",
-            "web_search": "0.0080000000"
+            "completion": "0.0000140000",
+            "input_cache_read": "0.0000001750",
+            "prompt": "0.0000017500",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6171,9 +6271,9 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000112000",
-            "input_cache_read": "0.0000001400",
-            "prompt": "0.0000014000"
+            "completion": "0.0000140000",
+            "input_cache_read": "0.0000001750",
+            "prompt": "0.0000017500"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6198,9 +6298,9 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0001344000",
-            "prompt": "0.0000168000",
-            "web_search": "0.0080000000"
+            "completion": "0.0001680000",
+            "prompt": "0.0000210000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6225,10 +6325,10 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000112000",
-            "input_cache_read": "0.0000001400",
-            "prompt": "0.0000014000",
-            "web_search": "0.0080000000"
+            "completion": "0.0000140000",
+            "input_cache_read": "0.0000001750",
+            "prompt": "0.0000017500",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6254,18 +6354,18 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000120000",
-            "input_cache_read": "0.0000002000",
+            "completion": "0.0000150000",
+            "input_cache_read": "0.0000002500",
             "overrides": [
               {
-                "completion": "0.0000180000",
-                "input_cache_read": "0.0000004000",
+                "completion": "0.0000225",
+                "input_cache_read": "0.0000005",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000040000"
+                "prompt": "0.000005"
               }
             ],
-            "prompt": "0.0000020000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000025000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6291,16 +6391,10 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000036000",
-            "input_cache_read": "0.0000000600",
-            "original": {
-              "completion": "0.0000045000",
-              "input_cache_read": "0.0000000750",
-              "prompt": "0.0000007500",
-              "web_search": "0.0100000000"
-            },
-            "prompt": "0.0000006000",
-            "web_search": "0.0080000000"
+            "completion": "0.0000045000",
+            "input_cache_read": "0.0000000750",
+            "prompt": "0.0000007500",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6326,10 +6420,10 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000010000",
-            "input_cache_read": "0.0000000160",
-            "prompt": "0.0000001600",
-            "web_search": "0.0080000000"
+            "completion": "0.0000012500",
+            "input_cache_read": "0.0000000200",
+            "prompt": "0.0000002000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6355,16 +6449,15 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0001440000",
+            "completion": "0.0001800000",
             "overrides": [
               {
-                "completion": "0.0002160000",
+                "completion": "0.00027",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000480000"
+                "prompt": "0.00006"
               }
             ],
-            "prompt": "0.0000240000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000300000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6389,14 +6482,9 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000240000",
-            "input_cache_read": "0.0000004000",
-            "original": {
-              "completion": "0.0000300000",
-              "input_cache_read": "0.0000005000",
-              "prompt": "0.0000050000"
-            },
-            "prompt": "0.0000040000"
+            "completion": "0.0000300000",
+            "input_cache_read": "0.0000005000",
+            "prompt": "0.0000050000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -6420,21 +6508,16 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0001440000",
-            "original": {
-              "completion": "0.0001800000",
-              "prompt": "0.0000300000",
-              "web_search": "0.0100000000"
-            },
+            "completion": "0.0001800000",
             "overrides": [
               {
-                "completion": "0.0002160000",
+                "completion": "0.00027",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000480000"
+                "prompt": "0.00006"
               }
             ],
-            "prompt": "0.0000240000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000300000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6458,10 +6541,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000009600",
-            "input_cache_read": "0.0000000160",
-            "input_cache_write": "0.0000002000",
-            "prompt": "0.0000001600"
+            "completion": "0.0000012000",
+            "input_cache_read": "0.0000000200",
+            "input_cache_write": "0.0000002500",
+            "prompt": "0.0000002000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -6484,10 +6567,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000009600",
-            "input_cache_read": "0.0000000160",
-            "input_cache_write": "0.0000002000",
-            "prompt": "0.0000001600"
+            "completion": "0.0000012000",
+            "input_cache_read": "0.0000000200",
+            "input_cache_write": "0.0000002500",
+            "prompt": "0.0000002000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -6511,18 +6594,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000004800",
-            "input_cache_read": "0.0000000080",
+            "completion": "0.0000006000",
+            "input_cache_read": "0.0000000100",
+            "input_cache_write": "0.0000001250",
             "overrides": [
               {
-                "completion": "0.0000007200",
-                "input_cache_read": "0.0000000160",
+                "completion": "0.0000009",
+                "input_cache_read": "0.00000002",
+                "input_cache_write": "0.00000025",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000001600"
+                "prompt": "0.0000002"
               }
             ],
-            "prompt": "0.0000000800",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000001000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6547,18 +6632,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000004800",
-            "input_cache_read": "0.0000000080",
+            "completion": "0.0000006000",
+            "input_cache_read": "0.0000000100",
+            "input_cache_write": "0.0000001250",
             "overrides": [
               {
-                "completion": "0.0000007200",
-                "input_cache_read": "0.0000000160",
+                "completion": "0.0000009",
+                "input_cache_read": "0.00000002",
+                "input_cache_write": "0.00000025",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000001600"
+                "prompt": "0.0000002"
               }
             ],
-            "prompt": "0.0000000800",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000001000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6582,10 +6669,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000240000",
-            "input_cache_read": "0.0000004000",
-            "input_cache_write": "0.0000050000",
-            "prompt": "0.0000040000"
+            "completion": "0.0000300000",
+            "input_cache_read": "0.0000005000",
+            "input_cache_write": "0.0000062500",
+            "prompt": "0.0000050000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -6608,10 +6695,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000240000",
-            "input_cache_read": "0.0000004000",
-            "input_cache_write": "0.0000050000",
-            "prompt": "0.0000040000"
+            "completion": "0.0000300000",
+            "input_cache_read": "0.0000005000",
+            "input_cache_write": "0.0000062500",
+            "prompt": "0.0000050000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -6635,20 +6722,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000120000",
-            "input_cache_read": "0.0000002000",
-            "input_cache_write": "0.0000025000",
+            "completion": "0.0000150000",
+            "input_cache_read": "0.0000002500",
+            "input_cache_write": "0.0000031250",
             "overrides": [
               {
-                "completion": "0.0000180000",
-                "input_cache_read": "0.0000004000",
-                "input_cache_write": "0.0000050000",
+                "completion": "0.0000225",
+                "input_cache_read": "0.0000005",
+                "input_cache_write": "0.00000625",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000040000"
+                "prompt": "0.000005"
               }
             ],
-            "prompt": "0.0000020000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000025000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6673,20 +6760,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000120000",
-            "input_cache_read": "0.0000002000",
-            "input_cache_write": "0.0000025000",
+            "completion": "0.0000150000",
+            "input_cache_read": "0.0000002500",
+            "input_cache_write": "0.0000031250",
             "overrides": [
               {
-                "completion": "0.0000180000",
-                "input_cache_read": "0.0000004000",
-                "input_cache_write": "0.0000050000",
+                "completion": "0.0000225",
+                "input_cache_read": "0.0000005",
+                "input_cache_write": "0.00000625",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000040000"
+                "prompt": "0.000005"
               }
             ],
-            "prompt": "0.0000020000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000025000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6710,10 +6797,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000096000",
-            "input_cache_read": "0.0000001600",
-            "input_cache_write": "0.0000020000",
-            "prompt": "0.0000016000"
+            "completion": "0.0000120000",
+            "input_cache_read": "0.0000002000",
+            "input_cache_write": "0.0000025000",
+            "prompt": "0.0000020000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -6736,10 +6823,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000096000",
-            "input_cache_read": "0.0000001600",
-            "input_cache_write": "0.0000020000",
-            "prompt": "0.0000016000"
+            "completion": "0.0000120000",
+            "input_cache_read": "0.0000002000",
+            "input_cache_write": "0.0000025000",
+            "prompt": "0.0000020000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -6763,18 +6850,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000048000",
-            "input_cache_read": "0.0000000800",
+            "completion": "0.0000060000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000012500",
             "overrides": [
               {
-                "completion": "0.0000072000",
-                "input_cache_read": "0.0000001600",
+                "completion": "0.000009",
+                "input_cache_read": "0.0000002",
+                "input_cache_write": "0.0000025",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000016000"
+                "prompt": "0.000002"
               }
             ],
-            "prompt": "0.0000008000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000010000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6799,18 +6888,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000048000",
-            "input_cache_read": "0.0000000800",
+            "completion": "0.0000060000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000012500",
             "overrides": [
               {
-                "completion": "0.0000072000",
-                "input_cache_read": "0.0000001600",
+                "completion": "0.000009",
+                "input_cache_read": "0.0000002",
+                "input_cache_write": "0.0000025",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000016000"
+                "prompt": "0.000002"
               }
             ],
-            "prompt": "0.0000008000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000010000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6834,16 +6925,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000400000",
-            "input_cache_read": "0.0000008000",
-            "input_cache_write": "0.0000100000",
-            "original": {
-              "completion": "0.0000500000",
-              "input_cache_read": "0.0000010000",
-              "input_cache_write": "0.0000125000",
-              "prompt": "0.0000100000"
-            },
-            "prompt": "0.0000080000"
+            "completion": "0.0000500000",
+            "input_cache_read": "0.0000010000",
+            "input_cache_write": "0.0000125000",
+            "prompt": "0.0000100000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -6867,27 +6952,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000800000",
-            "input_cache_read": "0.0000016000",
-            "input_cache_write": "0.0000200000",
-            "original": {
-              "completion": "0.0001000000",
-              "input_cache_read": "0.0000020000",
-              "input_cache_write": "0.0000250000",
-              "prompt": "0.0000200000",
-              "web_search": "0.0100000000"
-            },
+            "completion": "0.0001000000",
+            "input_cache_read": "0.0000020000",
+            "input_cache_write": "0.0000250000",
             "overrides": [
               {
-                "completion": "0.0001200000",
-                "input_cache_read": "0.0000032000",
-                "input_cache_write": "0.0000400000",
+                "completion": "0.0001500000",
+                "input_cache_read": "0.0000040000",
+                "input_cache_write": "0.0000500000",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000320000"
+                "prompt": "0.0000400000"
               }
             ],
-            "prompt": "0.0000160000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000200000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6913,27 +6991,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000200000",
-            "input_cache_read": "0.0000004000",
-            "input_cache_write": "0.0000050000",
-            "original": {
-              "completion": "0.0000250000",
-              "input_cache_read": "0.0000005000",
-              "input_cache_write": "0.0000062500",
-              "prompt": "0.0000050000",
-              "web_search": "0.0100000000"
-            },
+            "completion": "0.0000250000",
+            "input_cache_read": "0.0000005000",
+            "input_cache_write": "0.0000062500",
             "overrides": [
               {
-                "completion": "0.0000300000",
-                "input_cache_read": "0.0000008000",
-                "input_cache_write": "0.0000100000",
+                "completion": "0.0000375000",
+                "input_cache_read": "0.0000010000",
+                "input_cache_write": "0.0000125000",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000080000"
+                "prompt": "0.0000100000"
               }
             ],
-            "prompt": "0.0000040000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000050000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -6958,16 +7029,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000400000",
-            "input_cache_read": "0.0000008000",
-            "input_cache_write": "0.0000100000",
-            "original": {
-              "completion": "0.0000500000",
-              "input_cache_read": "0.0000010000",
-              "input_cache_write": "0.0000125000",
-              "prompt": "0.0000100000"
-            },
-            "prompt": "0.0000080000"
+            "completion": "0.0000500000",
+            "input_cache_read": "0.0000010000",
+            "input_cache_write": "0.0000125000",
+            "prompt": "0.0000100000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -6991,27 +7056,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000800000",
-            "input_cache_read": "0.0000016000",
-            "input_cache_write": "0.0000200000",
-            "original": {
-              "completion": "0.0001000000",
-              "input_cache_read": "0.0000020000",
-              "input_cache_write": "0.0000250000",
-              "prompt": "0.0000200000",
-              "web_search": "0.0100000000"
-            },
+            "completion": "0.0001000000",
+            "input_cache_read": "0.0000020000",
+            "input_cache_write": "0.0000250000",
             "overrides": [
               {
-                "completion": "0.0001200000",
-                "input_cache_read": "0.0000032000",
-                "input_cache_write": "0.0000400000",
+                "completion": "0.0001500000",
+                "input_cache_read": "0.0000040000",
+                "input_cache_write": "0.0000500000",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000320000"
+                "prompt": "0.0000400000"
               }
             ],
-            "prompt": "0.0000160000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000200000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7037,27 +7095,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000200000",
-            "input_cache_read": "0.0000004000",
-            "input_cache_write": "0.0000050000",
-            "original": {
-              "completion": "0.0000250000",
-              "input_cache_read": "0.0000005000",
-              "input_cache_write": "0.0000062500",
-              "prompt": "0.0000050000",
-              "web_search": "0.0100000000"
-            },
+            "completion": "0.0000250000",
+            "input_cache_read": "0.0000005000",
+            "input_cache_write": "0.0000062500",
             "overrides": [
               {
-                "completion": "0.0000300000",
-                "input_cache_read": "0.0000008000",
-                "input_cache_write": "0.0000100000",
+                "completion": "0.0000375000",
+                "input_cache_read": "0.0000010000",
+                "input_cache_write": "0.0000125000",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000080000"
+                "prompt": "0.0000100000"
               }
             ],
-            "prompt": "0.0000040000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000050000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7083,20 +7134,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000200000",
-            "input_cache_read": "0.0000004000",
-            "input_cache_write": "0.0000050000",
+            "completion": "0.0000250000",
+            "input_cache_read": "0.0000005000",
+            "input_cache_write": "0.0000062500",
             "overrides": [
               {
-                "completion": "0.0000300000",
-                "input_cache_read": "0.0000008000",
-                "input_cache_write": "0.0000100000",
+                "completion": "0.0000375",
+                "input_cache_read": "0.000001",
+                "input_cache_write": "0.0000125",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000080000"
+                "prompt": "0.00001"
               }
             ],
-            "prompt": "0.0000040000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000050000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7121,20 +7172,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000200000",
-            "input_cache_read": "0.0000004000",
-            "input_cache_write": "0.0000050000",
+            "completion": "0.0000250000",
+            "input_cache_read": "0.0000005000",
+            "input_cache_write": "0.0000062500",
             "overrides": [
               {
-                "completion": "0.0000300000",
-                "input_cache_read": "0.0000008000",
-                "input_cache_write": "0.0000100000",
+                "completion": "0.0000375",
+                "input_cache_read": "0.000001",
+                "input_cache_write": "0.0000125",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000080000"
+                "prompt": "0.00001"
               }
             ],
-            "prompt": "0.0000040000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000050000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7158,16 +7209,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000004000",
-            "input_cache_read": "0.0000000080",
-            "input_cache_write": "0.0000001000",
-            "original": {
-              "completion": "0.0000005000",
-              "input_cache_read": "0.0000000100",
-              "input_cache_write": "0.0000001250",
-              "prompt": "0.0000001000"
-            },
-            "prompt": "0.0000000800"
+            "completion": "0.0000005000",
+            "input_cache_read": "0.0000000100",
+            "input_cache_write": "0.0000001250",
+            "prompt": "0.0000001000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -7190,16 +7235,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000004000",
-            "input_cache_read": "0.0000000080",
-            "input_cache_write": "0.0000001000",
-            "original": {
-              "completion": "0.0000005000",
-              "input_cache_read": "0.0000000100",
-              "input_cache_write": "0.0000001250",
-              "prompt": "0.0000001000"
-            },
-            "prompt": "0.0000000800"
+            "completion": "0.0000005000",
+            "input_cache_read": "0.0000000100",
+            "input_cache_write": "0.0000001250",
+            "prompt": "0.0000001000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -7223,20 +7262,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000002000",
-            "input_cache_read": "0.0000000040",
-            "input_cache_write": "0.0000000500",
+            "completion": "0.0000002500",
+            "input_cache_read": "0.0000000050",
+            "input_cache_write": "0.0000000625",
             "overrides": [
               {
-                "completion": "0.0000003000",
-                "input_cache_read": "0.0000000080",
-                "input_cache_write": "0.0000001000",
+                "completion": "0.000000375",
+                "input_cache_read": "0.00000001",
+                "input_cache_write": "0.000000125",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000000800"
+                "prompt": "0.0000001"
               }
             ],
-            "prompt": "0.0000000400",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000000500",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7261,20 +7300,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000002000",
-            "input_cache_read": "0.0000000040",
-            "input_cache_write": "0.0000000500",
+            "completion": "0.0000002500",
+            "input_cache_read": "0.0000000050",
+            "input_cache_write": "0.0000000625",
             "overrides": [
               {
-                "completion": "0.0000003000",
-                "input_cache_read": "0.0000000080",
-                "input_cache_write": "0.0000001000",
+                "completion": "0.000000375",
+                "input_cache_read": "0.00000001",
+                "input_cache_write": "0.000000125",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000000800"
+                "prompt": "0.0000001"
               }
             ],
-            "prompt": "0.0000000400",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000000500",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7298,16 +7337,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000001600",
-            "input_cache_write": "0.0000020000",
-            "original": {
-              "completion": "0.0000100000",
-              "input_cache_read": "0.0000002000",
-              "input_cache_write": "0.0000025000",
-              "prompt": "0.0000020000"
-            },
-            "prompt": "0.0000016000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000002000",
+            "input_cache_write": "0.0000025000",
+            "prompt": "0.0000020000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -7330,16 +7363,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000001600",
-            "input_cache_write": "0.0000020000",
-            "original": {
-              "completion": "0.0000100000",
-              "input_cache_read": "0.0000002000",
-              "input_cache_write": "0.0000025000",
-              "prompt": "0.0000020000"
-            },
-            "prompt": "0.0000016000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000002000",
+            "input_cache_write": "0.0000025000",
+            "prompt": "0.0000020000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -7363,20 +7390,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000040000",
-            "input_cache_read": "0.0000000800",
-            "input_cache_write": "0.0000010000",
+            "completion": "0.0000050000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000012500",
             "overrides": [
               {
-                "completion": "0.0000060000",
-                "input_cache_read": "0.0000001600",
-                "input_cache_write": "0.0000020000",
+                "completion": "0.0000075",
+                "input_cache_read": "0.0000002",
+                "input_cache_write": "0.0000025",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000016000"
+                "prompt": "0.000002"
               }
             ],
-            "prompt": "0.0000008000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000010000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7401,20 +7428,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000040000",
-            "input_cache_read": "0.0000000800",
-            "input_cache_write": "0.0000010000",
+            "completion": "0.0000050000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000012500",
             "overrides": [
               {
-                "completion": "0.0000060000",
-                "input_cache_read": "0.0000001600",
-                "input_cache_write": "0.0000020000",
+                "completion": "0.0000075",
+                "input_cache_read": "0.0000002",
+                "input_cache_write": "0.0000025",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000016000"
+                "prompt": "0.000002"
               }
             ],
-            "prompt": "0.0000008000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000010000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7438,16 +7465,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000000800",
-            "input_cache_write": "0.0000020000",
-            "original": {
-              "completion": "0.0000100000",
-              "input_cache_read": "0.0000001000",
-              "input_cache_write": "0.0000025000",
-              "prompt": "0.0000020000"
-            },
-            "prompt": "0.0000016000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000025000",
+            "prompt": "0.0000020000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -7470,16 +7491,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000000800",
-            "input_cache_write": "0.0000020000",
-            "original": {
-              "completion": "0.0000100000",
-              "input_cache_read": "0.0000001000",
-              "input_cache_write": "0.0000025000",
-              "prompt": "0.0000020000"
-            },
-            "prompt": "0.0000016000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000025000",
+            "prompt": "0.0000020000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -7503,20 +7518,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000040000",
-            "input_cache_read": "0.0000000400",
-            "input_cache_write": "0.0000010000",
+            "completion": "0.0000050000",
+            "input_cache_read": "0.0000000500",
+            "input_cache_write": "0.0000012500",
             "overrides": [
               {
-                "completion": "0.0000060000",
-                "input_cache_read": "0.0000000800",
-                "input_cache_write": "0.0000020000",
+                "completion": "0.0000075",
+                "input_cache_read": "0.0000001",
+                "input_cache_write": "0.0000025",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000016000"
+                "prompt": "0.000002"
               }
             ],
-            "prompt": "0.0000008000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000010000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7541,20 +7556,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000040000",
-            "input_cache_read": "0.0000000400",
-            "input_cache_write": "0.0000010000",
+            "completion": "0.0000050000",
+            "input_cache_read": "0.0000000500",
+            "input_cache_write": "0.0000012500",
             "overrides": [
               {
-                "completion": "0.0000060000",
-                "input_cache_read": "0.0000000800",
-                "input_cache_write": "0.0000020000",
+                "completion": "0.0000075",
+                "input_cache_read": "0.0000001",
+                "input_cache_write": "0.0000025",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000016000"
+                "prompt": "0.000002"
               }
             ],
-            "prompt": "0.0000008000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000010000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7578,16 +7593,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000040000",
-            "input_cache_read": "0.0000000400",
-            "input_cache_write": "0.0000010000",
-            "original": {
-              "completion": "0.0000050000",
-              "input_cache_read": "0.0000000500",
-              "input_cache_write": "0.0000012500",
-              "prompt": "0.0000010000"
-            },
-            "prompt": "0.0000008000"
+            "completion": "0.0000050000",
+            "input_cache_read": "0.0000000500",
+            "input_cache_write": "0.0000012500",
+            "prompt": "0.0000010000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -7610,10 +7619,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000040000",
-            "input_cache_read": "0.0000000400",
-            "input_cache_write": "0.0000010000",
-            "prompt": "0.0000008000"
+            "completion": "0.0000050000",
+            "input_cache_read": "0.0000000500",
+            "input_cache_write": "0.0000012500",
+            "prompt": "0.0000010000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -7637,20 +7646,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000020000",
-            "input_cache_read": "0.0000000200",
-            "input_cache_write": "0.0000005000",
+            "completion": "0.0000025000",
+            "input_cache_read": "0.0000000250",
+            "input_cache_write": "0.0000006250",
             "overrides": [
               {
-                "completion": "0.0000030000",
-                "input_cache_read": "0.0000000400",
-                "input_cache_write": "0.0000010000",
+                "completion": "0.00000375",
+                "input_cache_read": "0.00000005",
+                "input_cache_write": "0.00000125",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000008000"
+                "prompt": "0.000001"
               }
             ],
-            "prompt": "0.0000004000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000005000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7675,20 +7684,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000020000",
-            "input_cache_read": "0.0000000200",
-            "input_cache_write": "0.0000005000",
+            "completion": "0.0000025000",
+            "input_cache_read": "0.0000000250",
+            "input_cache_write": "0.0000006250",
             "overrides": [
               {
-                "completion": "0.0000030000",
-                "input_cache_read": "0.0000000400",
-                "input_cache_write": "0.0000010000",
+                "completion": "0.00000375",
+                "input_cache_read": "0.00000005",
+                "input_cache_write": "0.00000125",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000008000"
+                "prompt": "0.000001"
               }
             ],
-            "prompt": "0.0000004000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000005000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7712,16 +7721,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000320000",
-            "input_cache_read": "0.0000003200",
-            "input_cache_write": "0.0000080000",
-            "original": {
-              "completion": "0.0000400000",
-              "input_cache_read": "0.0000004000",
-              "input_cache_write": "0.0000100000",
-              "prompt": "0.0000080000"
-            },
-            "prompt": "0.0000064000"
+            "completion": "0.0000400000",
+            "input_cache_read": "0.0000004000",
+            "input_cache_write": "0.0000100000",
+            "prompt": "0.0000080000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -7744,16 +7747,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000320000",
-            "input_cache_read": "0.0000003200",
-            "input_cache_write": "0.0000080000",
-            "original": {
-              "completion": "0.0000400000",
-              "input_cache_read": "0.0000004000",
-              "input_cache_write": "0.0000100000",
-              "prompt": "0.0000080000"
-            },
-            "prompt": "0.0000064000"
+            "completion": "0.0000400000",
+            "input_cache_read": "0.0000004000",
+            "input_cache_write": "0.0000100000",
+            "prompt": "0.0000080000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -7777,20 +7774,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000160000",
-            "input_cache_read": "0.0000001600",
-            "input_cache_write": "0.0000040000",
+            "completion": "0.0000200000",
+            "input_cache_read": "0.0000002000",
+            "input_cache_write": "0.0000050000",
             "overrides": [
               {
-                "completion": "0.0000240000",
-                "input_cache_read": "0.0000003200",
-                "input_cache_write": "0.0000080000",
+                "completion": "0.00003",
+                "input_cache_read": "0.0000004",
+                "input_cache_write": "0.00001",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000064000"
+                "prompt": "0.000008"
               }
             ],
-            "prompt": "0.0000032000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000040000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7815,20 +7812,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000160000",
-            "input_cache_read": "0.0000001600",
-            "input_cache_write": "0.0000040000",
+            "completion": "0.0000200000",
+            "input_cache_read": "0.0000002000",
+            "input_cache_write": "0.0000050000",
             "overrides": [
               {
-                "completion": "0.0000240000",
-                "input_cache_read": "0.0000003200",
-                "input_cache_write": "0.0000080000",
+                "completion": "0.00003",
+                "input_cache_read": "0.0000004",
+                "input_cache_write": "0.00001",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000064000"
+                "prompt": "0.000008"
               }
             ],
-            "prompt": "0.0000032000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000040000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7852,16 +7849,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000000800",
-            "input_cache_write": "0.0000020000",
-            "original": {
-              "completion": "0.0000100000",
-              "input_cache_read": "0.0000001000",
-              "input_cache_write": "0.0000025000",
-              "prompt": "0.0000020000"
-            },
-            "prompt": "0.0000016000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000025000",
+            "prompt": "0.0000020000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -7884,16 +7875,10 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000080000",
-            "input_cache_read": "0.0000000800",
-            "input_cache_write": "0.0000020000",
-            "original": {
-              "completion": "0.0000100000",
-              "input_cache_read": "0.0000001000",
-              "input_cache_write": "0.0000025000",
-              "prompt": "0.0000020000"
-            },
-            "prompt": "0.0000016000"
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000025000",
+            "prompt": "0.0000020000"
           },
           "supported_parameters": [
             "max_completion_tokens",
@@ -7917,20 +7902,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000040000",
-            "input_cache_read": "0.0000000400",
-            "input_cache_write": "0.0000010000",
+            "completion": "0.0000050000",
+            "input_cache_read": "0.0000000500",
+            "input_cache_write": "0.0000012500",
             "overrides": [
               {
-                "completion": "0.0000060000",
-                "input_cache_read": "0.0000000800",
-                "input_cache_write": "0.0000020000",
+                "completion": "0.0000075",
+                "input_cache_read": "0.0000001",
+                "input_cache_write": "0.0000025",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000016000"
+                "prompt": "0.000002"
               }
             ],
-            "prompt": "0.0000008000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000010000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7955,20 +7940,20 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000040000",
-            "input_cache_read": "0.0000000400",
-            "input_cache_write": "0.0000010000",
+            "completion": "0.0000050000",
+            "input_cache_read": "0.0000000500",
+            "input_cache_write": "0.0000012500",
             "overrides": [
               {
-                "completion": "0.0000060000",
-                "input_cache_read": "0.0000000800",
-                "input_cache_write": "0.0000020000",
+                "completion": "0.0000075",
+                "input_cache_read": "0.0000001",
+                "input_cache_write": "0.0000025",
                 "min_prompt_tokens": 272000,
-                "prompt": "0.0000016000"
+                "prompt": "0.000002"
               }
             ],
-            "prompt": "0.0000008000",
-            "web_search": "0.0080000000"
+            "prompt": "0.0000010000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -7992,10 +7977,10 @@
             "audio"
           ],
           "pricing": {
-            "audio": "0.0000256000",
+            "audio": "0.0000320000",
             "audio_output": "0.000064",
-            "completion": "0.0000080000",
-            "prompt": "0.0000020000"
+            "completion": "0.0000100000",
+            "prompt": "0.0000025000"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -8023,10 +8008,10 @@
             "audio"
           ],
           "pricing": {
-            "audio": "0.0000004800",
+            "audio": "0.0000006000",
             "audio_output": "0.0000024",
-            "completion": "0.0000019200",
-            "prompt": "0.0000004800"
+            "completion": "0.0000024000",
+            "prompt": "0.0000006000"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -8055,10 +8040,10 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000240000",
-            "input_cache_read": "0.0000004000",
-            "prompt": "0.0000040000",
-            "web_search": "0.0080000000"
+            "completion": "0.0000300000",
+            "input_cache_read": "0.0000005000",
+            "prompt": "0.0000050000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "max_tokens",
@@ -8077,8 +8062,8 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000002880",
-            "prompt": "0.0000000720"
+            "completion": "0.0000003600",
+            "prompt": "0.0000000900"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -8112,8 +8097,8 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000001088",
-            "prompt": "0.0000000237"
+            "completion": "0.0000001360",
+            "prompt": "0.0000000296"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -8144,9 +8129,9 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000001040",
-            "input_cache_read": "0.0000000240",
-            "prompt": "0.0000000240"
+            "completion": "0.0000001300",
+            "input_cache_read": "0.0000000300",
+            "prompt": "0.0000000300"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -8179,8 +8164,8 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000000896",
-            "prompt": "0.0000000192"
+            "completion": "0.0000001120",
+            "prompt": "0.0000000240"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -8211,9 +8196,9 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000002880",
-            "input_cache_read": "0.0000000720",
-            "prompt": "0.0000001360"
+            "completion": "0.0000003600",
+            "input_cache_read": "0.0000000900",
+            "prompt": "0.0000001700"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -8240,10 +8225,10 @@
             "file"
           ],
           "pricing": {
-            "completion": "0.0000064000",
-            "input_cache_read": "0.0000004000",
-            "prompt": "0.0000016000",
-            "web_search": "0.0080000000"
+            "completion": "0.0000080000",
+            "input_cache_read": "0.0000005000",
+            "prompt": "0.0000020000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -8266,9 +8251,9 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000640000",
-            "prompt": "0.0000160000",
-            "web_search": "0.0080000000"
+            "completion": "0.0000800000",
+            "prompt": "0.0000200000",
+            "web_search": "0.0100000000"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -8290,7 +8275,7 @@
           ],
           "pricing": {
             "completion": "0.0000000000",
-            "prompt": "0.0000001040"
+            "prompt": "0.0000001300"
           },
           "supported_parameters": []
         },
@@ -8316,7 +8301,7 @@
           ],
           "pricing": {
             "completion": "0.0000000000",
-            "prompt": "0.0000000800"
+            "prompt": "0.0000001000"
           },
           "supported_parameters": []
         },
@@ -8363,6 +8348,7 @@
           "supported_parameters": [
             "frequency_penalty",
             "include_reasoning",
+            "logit_bias",
             "logprobs",
             "max_tokens",
             "min_p",
@@ -8643,9 +8629,8 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000008000",
-            "input_cache_read": "0.0000000500",
-            "prompt": "0.0000001400"
+            "completion": "0.0000005500",
+            "prompt": "0.0000000900"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -8799,8 +8784,8 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000002800",
-            "prompt": "0.0000000700"
+            "completion": "0.0000006000",
+            "prompt": "0.0000001500"
           },
           "supported_parameters": [
             "max_tokens",
@@ -8923,8 +8908,7 @@
           ],
           "pricing": {
             "completion": "0.0000011000",
-            "input_cache_read": "0.0000000700",
-            "prompt": "0.0000001000"
+            "prompt": "0.0000000900"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -9111,6 +9095,40 @@
         {
           "advertised_free": false,
           "context_length": 262144,
+          "id": "qwen/qwen3.5-27b:tee",
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "pricing": {
+            "completion": "0.0000015000",
+            "input_cache_read": "0.0000000180",
+            "prompt": "0.0000001800"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 262144,
           "id": "qwen/qwen3.5-35b-a3b",
           "input_modalities": [
             "text",
@@ -9154,9 +9172,9 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.0000036000",
-            "input_cache_read": "0.0000003000",
-            "prompt": "0.0000005000"
+            "completion": "0.0000030000",
+            "input_cache_read": "0.0000002200",
+            "prompt": "0.0000004500"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -9190,9 +9208,9 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.0000001250",
-            "input_cache_read": "0.0000000765",
-            "prompt": "0.0000000850"
+            "completion": "0.0000001210",
+            "input_cache_read": "0.0000000740",
+            "prompt": "0.0000000820"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -9337,9 +9355,9 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.0000020000",
-            "input_cache_read": "0.0000000250",
-            "prompt": "0.0000002500"
+            "completion": "0.0000024300",
+            "input_cache_read": "0.0000000946",
+            "prompt": "0.0000002490"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -9348,6 +9366,40 @@
             "logprobs",
             "max_tokens",
             "min_p",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 262144,
+          "id": "qwen/qwen3.6-27b:tee",
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "pricing": {
+            "completion": "0.0000024300",
+            "input_cache_read": "0.0000000946",
+            "prompt": "0.0000002490"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
             "presence_penalty",
             "reasoning",
             "repetition_penalty",
@@ -9569,19 +9621,19 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000012800",
-            "input_cache_read": "0.0000000640",
-            "input_cache_write": "0.0000004000",
+            "completion": "0.0000008808",
+            "input_cache_read": "0.0000000448",
+            "input_cache_write": "0.0000002752",
             "overrides": [
               {
-                "completion": "0.00000384",
-                "input_cache_read": "0.000000192",
-                "input_cache_write": "0.0000012",
+                "completion": "0.0000026408",
+                "input_cache_read": "0.0000001328",
+                "input_cache_write": "0.0000008256",
                 "min_prompt_tokens": 256000,
-                "prompt": "0.00000096"
+                "prompt": "0.0000006608"
               }
             ],
-            "prompt": "0.0000003200"
+            "prompt": "0.0000002208"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -9745,17 +9797,17 @@
         },
         {
           "advertised_free": false,
-          "context_length": 1000000,
-          "id": "qwen/qwen3.8-flash",
+          "context_length": 262144,
+          "id": "qwen/qwen3.8-27b:tee",
           "input_modalities": [
             "text",
             "image",
             "video"
           ],
           "pricing": {
-            "completion": "0.0000004700",
-            "input_cache_read": "0.0000000160",
-            "prompt": "0.0000001500"
+            "completion": "0.0000012500",
+            "input_cache_read": "0.0000000163",
+            "prompt": "0.0000000340"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -9764,6 +9816,45 @@
             "max_tokens",
             "presence_penalty",
             "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "strict_tool_schemas",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 1000000,
+          "id": "qwen/qwen3.8-flash",
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "pricing": {
+            "completion": "0.0000003820",
+            "input_cache_read": "0.0000000140",
+            "input_cache_write": "0.0000001770",
+            "prompt": "0.0000001130"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "min_p",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
             "response_format",
             "seed",
             "stop",
@@ -9921,9 +10012,9 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.0000003600",
-            "input_cache_read": "0.0000000030",
-            "prompt": "0.0000000600"
+            "completion": "0.0000001440",
+            "input_cache_read": "0.0000000012",
+            "prompt": "0.0000000240"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -9933,6 +10024,41 @@
             "max_completion_tokens",
             "max_tokens",
             "min_p",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 1048576,
+          "id": "qwen/qwen4-35b-a3b:tee",
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "pricing": {
+            "completion": "0.0000002900",
+            "input_cache_read": "0.0000000029",
+            "prompt": "0.0000000390"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
             "presence_penalty",
             "reasoning",
             "reasoning_effort",
@@ -10265,34 +10391,6 @@
           "supported_parameters": []
         },
         {
-          "advertised_free": true,
-          "context_length": 1048576,
-          "id": "stealth/tinsel-alpha",
-          "input_modalities": [
-            "text",
-            "image",
-            "video",
-            "file",
-            "audio"
-          ],
-          "pricing": {
-            "completion": "0.0000000000",
-            "prompt": "0.0000000000"
-          },
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "reasoning_effort",
-            "response_format",
-            "structured_outputs",
-            "temperature",
-            "tool_choice",
-            "tools",
-            "top_p"
-          ]
-        },
-        {
           "advertised_free": false,
           "context_length": 256000,
           "id": "stepfun/step-3.7-flash",
@@ -10515,9 +10613,9 @@
             "audio"
           ],
           "pricing": {
-            "completion": "0.0000040500",
-            "input_cache_read": "0.0000001700",
-            "prompt": "0.0000010000"
+            "completion": "0.0000050625",
+            "input_cache_read": "0.0000002125",
+            "prompt": "0.0000012500"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -10560,6 +10658,41 @@
             "max_completion_tokens",
             "max_tokens",
             "min_p",
+            "parallel_tool_calls",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 262144,
+          "id": "thinkingmachines/inkling-2-mini:tee",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "pricing": {
+            "completion": "0.0000000965",
+            "input_cache_read": "0.0000000070",
+            "prompt": "0.0000000241"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
             "presence_penalty",
             "reasoning",
             "reasoning_effort",
@@ -11121,7 +11254,6 @@
             "logprobs",
             "max_tokens",
             "min_p",
-            "parallel_tool_calls",
             "presence_penalty",
             "reasoning",
             "repetition_penalty",
@@ -11149,9 +11281,9 @@
             "audio"
           ],
           "pricing": {
-            "completion": "0.0000005000",
-            "input_cache_read": "0.0000000250",
-            "prompt": "0.0000002500"
+            "completion": "0.0000010000",
+            "input_cache_read": "0.0000000500",
+            "prompt": "0.0000005000"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -11161,10 +11293,8 @@
             "presence_penalty",
             "reasoning",
             "repetition_penalty",
-            "response_format",
             "seed",
             "stop",
-            "structured_outputs",
             "temperature",
             "tool_choice",
             "tools",
@@ -11495,9 +11625,41 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000044000",
-            "input_cache_read": "0.0000002600",
-            "prompt": "0.0000014000"
+            "completion": "0.0000029524",
+            "input_cache_read": "0.0000001745",
+            "prompt": "0.0000009394"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 202752,
+          "id": "z-ai/glm-5.1:tee",
+          "input_modalities": [
+            "text"
+          ],
+          "pricing": {
+            "completion": "0.0000029500",
+            "input_cache_read": "0.0000001410",
+            "prompt": "0.0000009400"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -11914,6 +12076,7 @@
             "response_format",
             "seed",
             "stop",
+            "strict_tool_schemas",
             "structured_outputs",
             "temperature",
             "tool_choice",
@@ -12092,9 +12255,9 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000002000",
-            "input_cache_read": "0.0000000010",
-            "prompt": "0.0000000200"
+            "completion": "0.0000002600",
+            "input_cache_read": "0.0000000013",
+            "prompt": "0.0000000260"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -12156,9 +12319,9 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000044000",
-            "input_cache_read": "0.0000003000",
-            "prompt": "0.0000003000"
+            "completion": "0.0000004158",
+            "input_cache_read": "0.0000000044",
+            "prompt": "0.0000001386"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -12414,9 +12577,9 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.0000122894",
-            "input_cache_read": "0.0000001400",
-            "prompt": "0.0000001453"
+            "completion": "0.0000159000",
+            "input_cache_read": "0.0000001820",
+            "prompt": "0.0000001920"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -12711,7 +12874,7 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.0000000815",
+            "completion": "0.0000000784",
             "input_cache_read": "0.0000000300",
             "prompt": "0.0000000356"
           },
@@ -12804,6 +12967,7 @@
             "response_format",
             "seed",
             "stop",
+            "strict_tool_schemas",
             "structured_outputs",
             "temperature",
             "tool_choice",
@@ -12817,8 +12981,8 @@
       "source": "https://inference-api.nousresearch.com/v1/models"
     },
     "openrouter": {
-      "count": 464,
-      "free_count": 15,
+      "count": 474,
+      "free_count": 14,
       "models": [
         {
           "advertised_free": false,
@@ -12964,7 +13128,8 @@
           "pricing": {
             "completion": "0.000003",
             "input_cache_read": "0.00000003",
-            "prompt": "0.000001"
+            "prompt": "0.000001",
+            "web_search": "0.012"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -12974,6 +13139,38 @@
             "max_tokens",
             "min_p",
             "parallel_tool_calls",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 1048576,
+          "id": "amazon/ergo-1.0:tee",
+          "input_modalities": [
+            "text"
+          ],
+          "pricing": {
+            "completion": "0.000002385",
+            "input_cache_read": "0.0000000256275",
+            "prompt": "0.000000765"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
             "presence_penalty",
             "reasoning",
             "repetition_penalty",
@@ -13046,28 +13243,6 @@
           "pricing": {
             "completion": "0.00000014",
             "prompt": "0.000000035"
-          },
-          "supported_parameters": [
-            "max_tokens",
-            "stop",
-            "temperature",
-            "tools",
-            "top_k",
-            "top_p"
-          ]
-        },
-        {
-          "advertised_free": false,
-          "context_length": 1000000,
-          "id": "amazon/nova-premier-v1",
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "pricing": {
-            "completion": "0.0000125",
-            "input_cache_read": "0.000000625",
-            "prompt": "0.0000025"
           },
           "supported_parameters": [
             "max_tokens",
@@ -13962,16 +14137,6 @@
             "input_cache_read": "0.0000003",
             "input_cache_write": "0.00000375",
             "input_cache_write_1h": "0.000006",
-            "overrides": [
-              {
-                "completion": "0.0000225",
-                "input_cache_read": "0.0000006",
-                "input_cache_write": "0.0000075",
-                "input_cache_write_1h": "0.000012",
-                "min_prompt_tokens": 200000,
-                "prompt": "0.000006"
-              }
-            ],
             "prompt": "0.000003",
             "web_search": "0.01"
           },
@@ -14552,7 +14717,12 @@
           "supported_parameters": [
             "frequency_penalty",
             "max_tokens",
+            "min_p",
+            "presence_penalty",
+            "repetition_penalty",
             "response_format",
+            "seed",
+            "stop",
             "structured_outputs",
             "temperature",
             "tool_choice",
@@ -14577,7 +14747,6 @@
             "frequency_penalty",
             "include_reasoning",
             "logit_bias",
-            "logprobs",
             "max_tokens",
             "min_p",
             "presence_penalty",
@@ -14591,7 +14760,6 @@
             "tool_choice",
             "tools",
             "top_k",
-            "top_logprobs",
             "top_p"
           ]
         },
@@ -14859,14 +15027,15 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000015069",
-            "input_cache_read": "0.0000002",
-            "prompt": "0.00000089"
+            "completion": "0.0000015721",
+            "input_cache_read": "0.00000024",
+            "prompt": "0.00000037025"
           },
           "supported_parameters": [
             "frequency_penalty",
             "include_reasoning",
             "logit_bias",
+            "logprobs",
             "max_completion_tokens",
             "max_tokens",
             "min_p",
@@ -14882,6 +15051,7 @@
             "tool_choice",
             "tools",
             "top_k",
+            "top_logprobs",
             "top_p"
           ]
         },
@@ -14893,9 +15063,9 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000044",
+            "completion": "0.000002",
             "input_cache_read": "0.0000003",
-            "prompt": "0.0000003"
+            "prompt": "0.00000055"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -14929,9 +15099,9 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.00000048",
-            "input_cache_read": "0.000000018",
-            "prompt": "0.0000000503"
+            "completion": "0.0000001992",
+            "input_cache_read": "0.000000000996",
+            "prompt": "0.0000000498"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -14966,9 +15136,9 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000002",
-            "input_cache_read": "0.000000001",
-            "prompt": "0.00000002"
+            "completion": "0.00000025",
+            "input_cache_read": "0.0000000025",
+            "prompt": "0.000000045"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -15513,6 +15683,33 @@
             "completion": "0.0000015",
             "image_output": "0.00003",
             "prompt": "0.00000025",
+            "web_search": "0.014"
+          },
+          "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "seed",
+            "temperature",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 65536,
+          "id": "google/gemini-3.1-flash-lite-image:batch",
+          "input_modalities": [
+            "image",
+            "text"
+          ],
+          "pricing": {
+            "completion": "0.00000075",
+            "image_output": "0.000015",
+            "input_cache_read": "0.0000000125",
+            "input_cache_write": "0",
+            "prompt": "0.000000125",
             "web_search": "0.014"
           },
           "supported_parameters": [
@@ -16419,6 +16616,62 @@
         },
         {
           "advertised_free": false,
+          "context_length": 65536,
+          "id": "google/gemini-nano-banana-2.1:batch",
+          "input_modalities": [
+            "image",
+            "text"
+          ],
+          "pricing": {
+            "completion": "0.00000375",
+            "image_output": "0.000015",
+            "input_cache_read": "0.000000075",
+            "input_cache_write": "0",
+            "prompt": "0.00000075",
+            "web_search": "0.014"
+          },
+          "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "seed",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 131072,
+          "id": "google/gemini-nano-banana-3",
+          "input_modalities": [
+            "image",
+            "text"
+          ],
+          "pricing": {
+            "completion": "0.0000075",
+            "image_output": "0.00003",
+            "prompt": "0.0000015",
+            "web_search": "0.014"
+          },
+          "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "seed",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
           "context_length": 131072,
           "id": "google/gemini-omni-1.1-flash",
           "input_modalities": [
@@ -16591,9 +16844,9 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.0000003",
-            "input_cache_read": "0.00000005",
-            "prompt": "0.00000009"
+            "completion": "0.000000120553",
+            "input_cache_read": "0.000000009225",
+            "prompt": "0.000000032878"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -16640,6 +16893,40 @@
             "temperature",
             "tool_choice",
             "tools",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 262144,
+          "id": "google/gemma-4-26b-a4b-it:tee",
+          "input_modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "pricing": {
+            "completion": "0.000000159",
+            "input_cache_read": "0.000000011691",
+            "prompt": "0.0000000433"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
             "top_p"
           ]
         },
@@ -16701,6 +16988,40 @@
             "temperature",
             "tool_choice",
             "tools",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 131072,
+          "id": "google/gemma-4-31b-it:tee",
+          "input_modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "pricing": {
+            "completion": "0.000000296",
+            "input_cache_read": "0.00000005664",
+            "prompt": "0.000000096"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
             "top_p"
           ]
         },
@@ -16935,6 +17256,41 @@
         },
         {
           "advertised_free": false,
+          "context_length": 1048576,
+          "id": "inclusionai/ling-3.2-flash",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "pricing": {
+            "completion": "0.0000009",
+            "input_cache_read": "0.00000006",
+            "prompt": "0.0000003"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logit_bias",
+            "logprobs",
+            "max_tokens",
+            "min_p",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
           "context_length": 131072,
           "id": "inclusionai/lingsante-3.1-air-vl",
           "input_modalities": [
@@ -16942,9 +17298,9 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.00000018",
-            "input_cache_read": "0.000000012",
-            "prompt": "0.00000006"
+            "completion": "0.00000036",
+            "input_cache_read": "0.000000024",
+            "prompt": "0.00000012"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -17367,7 +17723,40 @@
           "pricing": {
             "completion": "0.0000005",
             "input_cache_read": "0.000000004",
-            "prompt": "0.0000001"
+            "input_cache_write": "0.000000125",
+            "prompt": "0.0000001",
+            "web_search": "0.0025"
+          },
+          "supported_parameters": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": true,
+          "context_length": 1048576,
+          "id": "meta/muse-ember-1.1:free",
+          "input_modalities": [
+            "text",
+            "image",
+            "video",
+            "file",
+            "audio"
+          ],
+          "pricing": {
+            "completion": "0",
+            "prompt": "0"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -17663,8 +18052,7 @@
           "pricing": {
             "completion": "0.00002",
             "input_cache_read": "0.0000002",
-            "prompt": "0.000004",
-            "web_search": "0.0025"
+            "prompt": "0.000004"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -18095,6 +18483,7 @@
             "temperature",
             "tool_choice",
             "tools",
+            "top_k",
             "top_p"
           ]
         },
@@ -18369,7 +18758,7 @@
         },
         {
           "advertised_free": false,
-          "context_length": 256000,
+          "context_length": 131072,
           "id": "mistralai/mistral-small-3.2-24b-instruct",
           "input_modalities": [
             "image",
@@ -18930,9 +19319,9 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.00000215",
-            "input_cache_read": "0.0000001",
-            "prompt": "0.0000005"
+            "completion": "0.0000012",
+            "input_cache_read": "0.00000006",
+            "prompt": "0.0000003"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -18982,15 +19371,15 @@
         },
         {
           "advertised_free": false,
-          "context_length": 262144,
+          "context_length": 1048576,
           "id": "nvidia/nemotron-3.5-lightning",
           "input_modalities": [
             "text"
           ],
           "pricing": {
-            "completion": "0.00000016",
-            "input_cache_read": "0.00000003",
-            "prompt": "0.00000006"
+            "completion": "0.0000001",
+            "input_cache_read": "0.000000005",
+            "prompt": "0.000000025"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -19176,7 +19565,6 @@
           ],
           "pricing": {
             "completion": "0.0000008",
-            "input_cache_read": "0.00000005",
             "prompt": "0.0000002",
             "web_search": "0.01"
           },
@@ -19227,7 +19615,6 @@
           ],
           "pricing": {
             "completion": "0.000004",
-            "input_cache_read": "0.00000025",
             "prompt": "0.000001",
             "web_search": "0.01"
           },
@@ -19452,7 +19839,6 @@
           ],
           "pricing": {
             "completion": "0.0000003",
-            "input_cache_read": "0.0000000375",
             "prompt": "0.000000075"
           },
           "supported_parameters": [
@@ -19485,7 +19871,6 @@
           ],
           "pricing": {
             "completion": "0.000005",
-            "input_cache_read": "0.000000625",
             "prompt": "0.00000125"
           },
           "supported_parameters": [
@@ -20257,8 +20642,7 @@
                 "prompt": "0.00006"
               }
             ],
-            "prompt": "0.00003",
-            "web_search": "0.01"
+            "prompt": "0.00003"
           },
           "supported_parameters": [
             "include_reasoning",
@@ -20612,10 +20996,12 @@
           "pricing": {
             "completion": "0.0000006",
             "input_cache_read": "0.00000001",
+            "input_cache_write": "0.000000125",
             "overrides": [
               {
                 "completion": "0.0000009",
                 "input_cache_read": "0.00000002",
+                "input_cache_write": "0.00000025",
                 "min_prompt_tokens": 272000,
                 "prompt": "0.0000002"
               }
@@ -20648,10 +21034,12 @@
           "pricing": {
             "completion": "0.0000006",
             "input_cache_read": "0.00000001",
+            "input_cache_write": "0.000000125",
             "overrides": [
               {
                 "completion": "0.0000009",
                 "input_cache_read": "0.00000002",
+                "input_cache_write": "0.00000025",
                 "min_prompt_tokens": 272000,
                 "prompt": "0.0000002"
               }
@@ -20916,10 +21304,12 @@
           "pricing": {
             "completion": "0.000006",
             "input_cache_read": "0.0000001",
+            "input_cache_write": "0.00000125",
             "overrides": [
               {
                 "completion": "0.000009",
                 "input_cache_read": "0.0000002",
+                "input_cache_write": "0.0000025",
                 "min_prompt_tokens": 272000,
                 "prompt": "0.000002"
               }
@@ -20952,10 +21342,12 @@
           "pricing": {
             "completion": "0.000006",
             "input_cache_read": "0.0000001",
+            "input_cache_write": "0.00000125",
             "overrides": [
               {
                 "completion": "0.000009",
                 "input_cache_read": "0.0000002",
+                "input_cache_write": "0.0000025",
                 "min_prompt_tokens": 272000,
                 "prompt": "0.000002"
               }
@@ -22391,7 +22783,6 @@
           ],
           "pricing": {
             "completion": "0.000004",
-            "input_cache_read": "0.00000025",
             "prompt": "0.000001",
             "web_search": "0.01"
           },
@@ -22645,40 +23036,7 @@
           "supported_parameters": [
             "frequency_penalty",
             "include_reasoning",
-            "logprobs",
-            "max_tokens",
-            "min_p",
-            "presence_penalty",
-            "reasoning",
-            "reasoning_effort",
-            "repetition_penalty",
-            "response_format",
-            "seed",
-            "stop",
-            "structured_outputs",
-            "temperature",
-            "tool_choice",
-            "tools",
-            "top_k",
-            "top_logprobs",
-            "top_p"
-          ]
-        },
-        {
-          "advertised_free": true,
-          "context_length": 1048576,
-          "id": "particle-ai/particle-1:free",
-          "input_modalities": [
-            "text",
-            "image"
-          ],
-          "pricing": {
-            "completion": "0",
-            "prompt": "0"
-          },
-          "supported_parameters": [
-            "frequency_penalty",
-            "include_reasoning",
+            "logit_bias",
             "logprobs",
             "max_tokens",
             "min_p",
@@ -23106,9 +23464,8 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000008",
-            "input_cache_read": "0.00000005",
-            "prompt": "0.00000014"
+            "completion": "0.00000055",
+            "prompt": "0.00000009"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -23263,8 +23620,8 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.00000028",
-            "prompt": "0.00000007"
+            "completion": "0.0000006",
+            "prompt": "0.00000015"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -23364,8 +23721,7 @@
           ],
           "pricing": {
             "completion": "0.0000011",
-            "input_cache_read": "0.00000007",
-            "prompt": "0.0000001"
+            "prompt": "0.00000009"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -23552,6 +23908,40 @@
         {
           "advertised_free": false,
           "context_length": 262144,
+          "id": "qwen/qwen3.5-27b:tee",
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "pricing": {
+            "completion": "0.0000015",
+            "input_cache_read": "0.000000018",
+            "prompt": "0.00000018"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 262144,
           "id": "qwen/qwen3.5-35b-a3b",
           "input_modalities": [
             "text",
@@ -23595,9 +23985,9 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.0000036",
-            "input_cache_read": "0.0000003",
-            "prompt": "0.0000005"
+            "completion": "0.000003",
+            "input_cache_read": "0.00000022",
+            "prompt": "0.00000045"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -23631,9 +24021,9 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.000000125",
-            "input_cache_read": "0.0000000765",
-            "prompt": "0.000000085"
+            "completion": "0.000000119",
+            "input_cache_read": "0.000000073",
+            "prompt": "0.000000081"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -23778,9 +24168,9 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.000002",
-            "input_cache_read": "0.000000025",
-            "prompt": "0.00000025"
+            "completion": "0.00000243",
+            "input_cache_read": "0.00000009462",
+            "prompt": "0.000000249"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -23789,6 +24179,40 @@
             "logprobs",
             "max_tokens",
             "min_p",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 262144,
+          "id": "qwen/qwen3.6-27b:tee",
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "pricing": {
+            "completion": "0.00000243",
+            "input_cache_read": "0.00000009462",
+            "prompt": "0.000000249"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
             "presence_penalty",
             "reasoning",
             "repetition_penalty",
@@ -24010,19 +24434,19 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.00000128",
-            "input_cache_read": "0.000000064",
-            "input_cache_write": "0.0000004",
+            "completion": "0.0000008808",
+            "input_cache_read": "0.0000000448",
+            "input_cache_write": "0.0000002752",
             "overrides": [
               {
-                "completion": "0.00000384",
-                "input_cache_read": "0.000000192",
-                "input_cache_write": "0.0000012",
+                "completion": "0.0000026408",
+                "input_cache_read": "0.0000001328",
+                "input_cache_write": "0.0000008256",
                 "min_prompt_tokens": 256000,
-                "prompt": "0.00000096"
+                "prompt": "0.0000006608"
               }
             ],
-            "prompt": "0.00000032"
+            "prompt": "0.0000002208"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -24186,17 +24610,17 @@
         },
         {
           "advertised_free": false,
-          "context_length": 1000000,
-          "id": "qwen/qwen3.8-flash",
+          "context_length": 262144,
+          "id": "qwen/qwen3.8-27b:tee",
           "input_modalities": [
             "text",
             "image",
             "video"
           ],
           "pricing": {
-            "completion": "0.00000047",
-            "input_cache_read": "0.000000016",
-            "prompt": "0.00000015"
+            "completion": "0.00000125",
+            "input_cache_read": "0.00000001632",
+            "prompt": "0.000000034"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -24205,6 +24629,45 @@
             "max_tokens",
             "presence_penalty",
             "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "strict_tool_schemas",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 1000000,
+          "id": "qwen/qwen3.8-flash",
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "pricing": {
+            "completion": "0.000000382",
+            "input_cache_read": "0.000000014",
+            "input_cache_write": "0.000000177",
+            "prompt": "0.000000113"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "min_p",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
             "response_format",
             "seed",
             "stop",
@@ -24362,9 +24825,9 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.00000036",
-            "input_cache_read": "0.000000003",
-            "prompt": "0.00000006"
+            "completion": "0.000000144",
+            "input_cache_read": "0.0000000012",
+            "prompt": "0.000000024"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -24374,6 +24837,41 @@
             "max_completion_tokens",
             "max_tokens",
             "min_p",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 1048576,
+          "id": "qwen/qwen4-35b-a3b:tee",
+          "input_modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "pricing": {
+            "completion": "0.00000029",
+            "input_cache_read": "0.000000002925",
+            "prompt": "0.000000039"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
             "presence_penalty",
             "reasoning",
             "reasoning_effort",
@@ -24839,34 +25337,6 @@
           ]
         },
         {
-          "advertised_free": true,
-          "context_length": 1048576,
-          "id": "stealth/tinsel-alpha",
-          "input_modalities": [
-            "text",
-            "image",
-            "video",
-            "file",
-            "audio"
-          ],
-          "pricing": {
-            "completion": "0",
-            "prompt": "0"
-          },
-          "supported_parameters": [
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "reasoning_effort",
-            "response_format",
-            "structured_outputs",
-            "temperature",
-            "tool_choice",
-            "tools",
-            "top_p"
-          ]
-        },
-        {
           "advertised_free": false,
           "context_length": 256000,
           "id": "stepfun/step-3.7-flash",
@@ -25042,9 +25512,9 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.000002501",
-            "input_cache_read": "0.000000042",
-            "prompt": "0.000000834"
+            "completion": "0.0000012505",
+            "input_cache_read": "0.000000021",
+            "prompt": "0.000000417"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -25103,33 +25573,6 @@
             "tools",
             "top_k",
             "top_logprobs",
-            "top_p"
-          ]
-        },
-        {
-          "advertised_free": false,
-          "context_length": 1048576,
-          "id": "tencent/hy4-preview",
-          "input_modalities": [
-            "text"
-          ],
-          "pricing": {
-            "completion": "0.000002501",
-            "input_cache_read": "0.000000042",
-            "prompt": "0.000000834"
-          },
-          "supported_parameters": [
-            "frequency_penalty",
-            "include_reasoning",
-            "max_tokens",
-            "reasoning",
-            "reasoning_effort",
-            "response_format",
-            "structured_outputs",
-            "temperature",
-            "tool_choice",
-            "tools",
-            "top_k",
             "top_p"
           ]
         },
@@ -25228,9 +25671,9 @@
             "audio"
           ],
           "pricing": {
-            "completion": "0.00000405",
-            "input_cache_read": "0.00000017",
-            "prompt": "0.000001"
+            "completion": "0.0000050625",
+            "input_cache_read": "0.0000002125",
+            "prompt": "0.00000125"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -25273,6 +25716,41 @@
             "max_completion_tokens",
             "max_tokens",
             "min_p",
+            "parallel_tool_calls",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 262144,
+          "id": "thinkingmachines/inkling-2-mini:tee",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "pricing": {
+            "completion": "0.0000000965",
+            "input_cache_read": "0.000000006989",
+            "prompt": "0.0000000241"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
             "presence_penalty",
             "reasoning",
             "reasoning_effort",
@@ -25411,10 +25889,8 @@
             "presence_penalty",
             "reasoning",
             "repetition_penalty",
-            "response_format",
             "seed",
             "stop",
-            "structured_outputs",
             "temperature",
             "top_k",
             "top_p"
@@ -25943,7 +26419,6 @@
             "logprobs",
             "max_tokens",
             "min_p",
-            "parallel_tool_calls",
             "presence_penalty",
             "reasoning",
             "repetition_penalty",
@@ -25971,9 +26446,9 @@
             "audio"
           ],
           "pricing": {
-            "completion": "0.0000005",
-            "input_cache_read": "0.000000025",
-            "prompt": "0.00000025"
+            "completion": "0.000001",
+            "input_cache_read": "0.00000005",
+            "prompt": "0.0000005"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -25983,10 +26458,8 @@
             "presence_penalty",
             "reasoning",
             "repetition_penalty",
-            "response_format",
             "seed",
             "stop",
-            "structured_outputs",
             "temperature",
             "tool_choice",
             "tools",
@@ -26320,9 +26793,41 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000044",
-            "input_cache_read": "0.00000026",
-            "prompt": "0.0000014"
+            "completion": "0.0000029524",
+            "input_cache_read": "0.00000017446",
+            "prompt": "0.0000009394"
+          },
+          "supported_parameters": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logprobs",
+            "max_tokens",
+            "presence_penalty",
+            "reasoning",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        {
+          "advertised_free": false,
+          "context_length": 202752,
+          "id": "z-ai/glm-5.1:tee",
+          "input_modalities": [
+            "text"
+          ],
+          "pricing": {
+            "completion": "0.00000295",
+            "input_cache_read": "0.000000141",
+            "prompt": "0.00000094"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -26426,9 +26931,9 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.0000000815",
-            "input_cache_read": "0.00000003",
-            "prompt": "0.0000000356"
+            "completion": "0.00000034",
+            "input_cache_read": "0.00000002",
+            "prompt": "0.000000105"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -26679,6 +27184,7 @@
             "response_format",
             "seed",
             "stop",
+            "strict_tool_schemas",
             "structured_outputs",
             "temperature",
             "tool_choice",
@@ -26857,9 +27363,9 @@
             "image"
           ],
           "pricing": {
-            "completion": "0.0000002",
-            "input_cache_read": "0.000000001",
-            "prompt": "0.00000002"
+            "completion": "0.00000026",
+            "input_cache_read": "0.0000000013",
+            "prompt": "0.000000026"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -26921,9 +27427,9 @@
             "text"
           ],
           "pricing": {
-            "completion": "0.0000044",
-            "input_cache_read": "0.0000003",
-            "prompt": "0.0000003"
+            "completion": "0.0000004158",
+            "input_cache_read": "0.00000000441",
+            "prompt": "0.0000001386"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -27179,9 +27685,9 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.0000122894",
-            "input_cache_read": "0.00000014",
-            "prompt": "0.0000001453"
+            "completion": "0.0000159",
+            "input_cache_read": "0.000000182",
+            "prompt": "0.000000192"
           },
           "supported_parameters": [
             "frequency_penalty",
@@ -27515,7 +28021,7 @@
             "video"
           ],
           "pricing": {
-            "completion": "0.0000000815",
+            "completion": "0.0000000784",
             "input_cache_read": "0.00000003",
             "prompt": "0.0000000356"
           },
@@ -27608,6 +28114,7 @@
             "response_format",
             "seed",
             "stop",
+            "strict_tool_schemas",
             "structured_outputs",
             "temperature",
             "tool_choice",
