@@ -11,6 +11,8 @@ Install Git and Python 3.11+ if missing. Then:
 git clone https://github.com/subtiliorars-sys/hermes-config.git
 cd hermes-config
 hermes auth add nous
+hermes auth add xai-oauth
+gh auth login
 python install.py --apply
 ```
 
@@ -24,10 +26,11 @@ Ollama routes are included only if localhost:11434 is reachable and the exact mo
 
 ## Current exported setup
 
-- Primary and delegated agents: `openai/gpt-6-astra`, provider `nous`.
-- Primary fallback order: `google/gemini-4-argon`, `deepseek/deepseek-v4.1-flash`, then the saved Nous free-model chain, then local `qwen3:4b` when available.
-- Auxiliary tasks: `stepfun/step-3.7-flash:free`; vision: `ornith/ornith-1.5-122b:free`; saved free-model fallback chains included.
-- Delegation limit: five concurrent children, two levels deep.
+- Primary: `openai/gpt-6-astra` via `nous` (ChatGPT plan sharing).
+- Primary fallback order: `grok-4.7` (`xai-oauth`), `nvidia/nemotron-3-ultra-550b-a55b:free` (`or-vault`), `upstage/solar-mini-4-5:free` (`nous`), `z-ai/glm-5.3:free` (`or-vault`), `gpt-4.1` (`copilot`), `grok-4.20-0309-non-reasoning` (`xai-oauth`), then local `qwen3:4b` when Ollama is available.
+- Delegation (free-first): `upstage/solar-mini-4-5:free` (`nous`), falling back to `nvidia/nemotron-3-ultra-550b-a55b:free` (`or-vault`), `grok-4.7` (`xai-oauth`), and `gpt-4.1` (`copilot`). Limit: five concurrent children, two levels deep.
+- Auxiliary tasks: `upstage/solar-mini-4-5:free` (`nous`) for text side tasks; `grok-4.20-0309-non-reasoning` (`xai-oauth`) for vision (falling back to `nvidia/nemotron-3.5-super-vl:free` via `or-vault` and `gpt-4.1`/`gpt-4o` via `copilot`).
+- `providers.or-vault`: OpenRouter endpoint using a `key_cmd` that fetches and decrypts the GPG-encrypted OpenRouter key at runtime from your private GitHub vault via `gh` + `gpg` (no plaintext credentials stored locally or in this repo).
 - MOA presets are exported, but the main route is direct Nous, NOT MOA. A selected MOA preset alone does not activate MOA.
 
 `routing.json` is the canonical portable policy. `config.yaml` is a readable routing-only reference, NOT a complete config to copy over an existing installation. The exported identifiers are preserved exactly. Catalog reports flag missing IDs; this repo never silently replaces them. The initial live audit flags `upstage/solar-pro4:free` and `tencent/hy3:free` as missing from the Nous catalog. They remain in this exact-source snapshot; do not mistake them for verified working fallbacks.

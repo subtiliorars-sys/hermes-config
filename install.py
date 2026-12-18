@@ -12,7 +12,7 @@ import sys
 import urllib.request
 
 ROOT = Path(__file__).resolve().parent
-ALLOWED = {'model', 'fallback_providers', 'auxiliary', 'delegation', 'moa'}
+ALLOWED = {'model', 'fallback_providers', 'auxiliary', 'delegation', 'moa', 'providers'}
 FORBIDDEN = {'api_key', 'token', 'access_token', 'refresh_token', 'password', 'secret'}
 
 
@@ -111,7 +111,7 @@ def main():
     if not args.apply:
         for key, value in plan:
             print(f'  {key} = {json.dumps(value)}')
-        print('No files changed. Use --apply to install. Authenticate separately: hermes auth add nous')
+        print('No files changed. Use --apply to install. Authenticate separately: hermes auth add nous && hermes auth add xai-oauth && gh auth login')
         return 0
     if not cli:
         raise RuntimeError('hermes executable not on PATH')
@@ -154,7 +154,7 @@ def main():
             target.unlink()
         raise
     print(f'Verified {len(plan)} routing settings. Restart Hermes to use them.')
-    print('Credentials were not copied. Authenticate on this device: hermes auth add nous')
+    print('Credentials were not copied. Authenticate on this device: hermes auth add nous && hermes auth add xai-oauth && gh auth login')
     return 0
 
 

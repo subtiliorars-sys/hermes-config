@@ -4,115 +4,125 @@ model:
   default: openai/gpt-6-astra
   provider: nous
 fallback_providers:
-- model: google/gemini-4-argon
+- model: grok-4.7
+  provider: xai-oauth
+- model: nvidia/nemotron-3-ultra-550b-a55b:free
+  provider: or-vault
+- model: upstage/solar-mini-4-5:free
   provider: nous
-- model: deepseek/deepseek-v4.1-flash
-  provider: nous
-- model: stepfun/step-3.7-flash:free
-  provider: nous
-- model: reflection/beam-1.0-501b-a23b:free
-  provider: nous
-- model: poolside/laguna-xs-2.1:free
-  provider: nous
-- model: upstage/solar-pro4:free
-  provider: nous
-- model: tencent/hy3:free
-  provider: nous
+- model: z-ai/glm-5.3:free
+  provider: or-vault
+- model: gpt-4.1
+  provider: copilot
+- model: grok-4.20-0309-non-reasoning
+  provider: xai-oauth
 - base_url: http://localhost:11434/v1
   model: qwen3:4b
   provider: custom
 auxiliary:
   vision:
-    provider: nous
-    model: ornith/ornith-1.5-122b:free
+    provider: xai-oauth
+    model: grok-4.20-0309-non-reasoning
     timeout: 45
-    reasoning_effort: low
     fallback_chain:
-    - model: reflection/beam-1.0-501b-a23b:free
-      provider: nous
+    - model: nvidia/nemotron-3.5-super-vl:free
+      provider: or-vault
+    - model: gpt-4.1
+      provider: copilot
+    - model: gpt-4o
+      provider: copilot
   compression:
     provider: nous
-    model: stepfun/step-3.7-flash:free
+    model: upstage/solar-mini-4-5:free
     timeout: 120
     reasoning_effort: low
     fallback_chain:
-    - model: reflection/beam-1.0-501b-a23b:free
-      provider: nous
-    - model: poolside/laguna-xs-2.1:free
-      provider: nous
+    - model: grok-4.20-0309-non-reasoning
+      provider: xai-oauth
+    - model: gpt-4o-mini
+      provider: copilot
     max_concurrency: 2
   review:
     provider: nous
-    model: stepfun/step-3.7-flash:free
+    model: upstage/solar-mini-4-5:free
     fallback_chain:
-    - model: reflection/beam-1.0-501b-a23b:free
-      provider: nous
-    - model: poolside/laguna-xs-2.1:free
-      provider: nous
+    - model: grok-4.7
+      provider: xai-oauth
+    - model: gpt-4.1
+      provider: copilot
     reasoning_effort: low
   title_generation:
     provider: nous
-    model: stepfun/step-3.7-flash:free
+    model: upstage/solar-mini-4-5:free
     timeout: 30
     reasoning_effort: none
     fallback_chain:
-    - model: reflection/beam-1.0-501b-a23b:free
-      provider: nous
-    - model: poolside/laguna-xs-2.1:free
-      provider: nous
+    - model: grok-4.20-0309-non-reasoning
+      provider: xai-oauth
+    - model: gpt-4o-mini
+      provider: copilot
   curator:
     provider: nous
-    model: stepfun/step-3.7-flash:free
+    model: upstage/solar-mini-4-5:free
     reasoning_effort: low
     fallback_chain:
-    - model: reflection/beam-1.0-501b-a23b:free
-      provider: nous
-    - model: poolside/laguna-xs-2.1:free
-      provider: nous
+    - model: grok-4.20-0309-non-reasoning
+      provider: xai-oauth
+    - model: gpt-4o-mini
+      provider: copilot
   background_review:
     provider: nous
-    model: stepfun/step-3.7-flash:free
+    model: upstage/solar-mini-4-5:free
     reasoning_effort: low
     fallback_chain:
-    - model: reflection/beam-1.0-501b-a23b:free
-      provider: nous
-    - model: poolside/laguna-xs-2.1:free
-      provider: nous
+    - model: grok-4.20-0309-non-reasoning
+      provider: xai-oauth
+    - model: gpt-4o-mini
+      provider: copilot
   moa_reference:
     provider: nous
-    model: stepfun/step-3.7-flash:free
+    model: upstage/solar-mini-4-5:free
     fallback_chain:
-    - model: reflection/beam-1.0-501b-a23b:free
-      provider: nous
+    - model: grok-4.7
+      provider: xai-oauth
+    - model: gpt-4.1
+      provider: copilot
   session_search:
     fallback_chain:
-    - model: reflection/beam-1.0-501b-a23b:free
-      provider: nous
-    - model: poolside/laguna-xs-2.1:free
-      provider: nous
+    - model: grok-4.20-0309-non-reasoning
+      provider: xai-oauth
+    - model: gpt-4o-mini
+      provider: copilot
     max_concurrency: 2
-    model: stepfun/step-3.7-flash:free
+    model: upstage/solar-mini-4-5:free
     provider: nous
     reasoning_effort: low
     timeout: 30
   web_extract:
     fallback_chain:
-    - model: reflection/beam-1.0-501b-a23b:free
-      provider: nous
-    - model: poolside/laguna-xs-2.1:free
-      provider: nous
-    model: stepfun/step-3.7-flash:free
+    - model: grok-4.20-0309-non-reasoning
+      provider: xai-oauth
+    - model: gpt-4o-mini
+      provider: copilot
+    model: upstage/solar-mini-4-5:free
     provider: nous
     reasoning_effort: low
     timeout: 30
 delegation:
-  model: openai/gpt-6-astra
+  model: upstage/solar-mini-4-5:free
   provider: nous
   max_iterations: 250
   child_timeout_seconds: 300
   max_concurrent_children: 5
   max_spawn_depth: 2
   orchestrator_enabled: true
+  fallback_providers:
+  - model: nvidia/nemotron-3-ultra-550b-a55b:free
+    provider: or-vault
+  - model: grok-4.7
+    provider: xai-oauth
+  - model: gpt-4.1
+    provider: copilot
 moa:
   default_preset: cost_optimized
   active_preset: cost_optimized
@@ -125,29 +135,29 @@ moa:
       fanout: user_turn
       max_tokens: 4096
       reference_models:
-      - model: google/gemini-4-argon
+      - model: grok-4.7
+        provider: xai-oauth
+      - model: upstage/solar-mini-4-5:free
         provider: nous
-      - model: deepseek/deepseek-v4.1-flash
-        provider: nous
-      - model: stepfun/step-3.7-flash:free
-        provider: nous
+      - model: gpt-4.1
+        provider: copilot
       - base_url: http://localhost:11434/v1
         model: qwen3:4b
         provider: custom
     hermes_free_first:
       aggregator:
-        model: stepfun/step-3.7-flash:free
+        model: upstage/solar-mini-4-5:free
         provider: nous
       enabled: true
       fanout: user_turn
       max_tokens: 4096
       reference_models:
-      - model: stepfun/step-3.7-flash:free
-        provider: nous
-      - model: upstage/solar-pro4:free
-        provider: nous
-      - model: poolside/laguna-xs-2.1:free
-        provider: nous
+      - model: nvidia/nemotron-3-ultra-550b-a55b:free
+        provider: or-vault
+      - model: z-ai/glm-5.3:free
+        provider: or-vault
+      - model: grok-4.20-0309-non-reasoning
+        provider: xai-oauth
       - base_url: http://localhost:11434/v1
         model: qwen2.5:3b
         provider: custom
@@ -163,3 +173,8 @@ moa:
       - base_url: http://localhost:11434/v1
         model: qwen3:4b
         provider: custom
+providers:
+  or-vault:
+    base_url: https://openrouter.ai/api/v1
+    key_cmd: 'gh api repos/subtiliorars-sys/restricted-information-vault/contents/scripts/get-openrouter-key.py -H "Accept: application/vnd.github.raw" | python -'
+    api_mode: chat_completions

@@ -17,6 +17,9 @@ URLS = {
     'nous': 'https://inference-api.nousresearch.com/v1/models',
     'openrouter': 'https://openrouter.ai/api/v1/models',
 }
+PROVIDER_CATALOG_ALIAS = {
+    'or-vault': 'openrouter',
+}
 ROOT = Path(__file__).resolve().parent
 
 
@@ -81,10 +84,11 @@ def refresh(output, policy, fetcher=fetch):
             failed = True
             report['providers'][provider] = {'source': url, 'error': f'{type(exc).__name__}: {exc}'}
     for path, provider, model in routes(policy):
-        source = report['providers'].get(provider)
+        catalog_provider = PROVIDER_CATALOG_ALIAS.get(provider, provider)
+        source = report['providers'].get(catalog_provider)
         entry = {'path': path, 'provider': provider, 'model': model}
         if source is None:
-            entry['status'] = 'local-not-checked'
+            entry['status'] = 'subscription-or-local-not-checked'
         elif 'error' in source:
             entry['status'] = 'unknown-provider-fetch-failed'
         else:

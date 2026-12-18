@@ -1,58 +1,63 @@
 # Model catalog audit
 
-Checked: 2026-12-14T06:55:38.967818+00:00
+Checked: 2026-12-18T05:35:09.895530+00:00
 
 Listing/pricing audit only; no inference calls, quality ranking, entitlement test or automatic routing changes.
 
-- nous: 412 listed; 1 advertised zero-cost text tokens
-- openrouter: 466 listed; 14 advertised zero-cost text tokens
+- nous: 415 listed; 1 advertised zero-cost text tokens
+- openrouter: 472 listed; 17 advertised zero-cost text tokens
 
 | Config path | Provider | Model | Status |
 |---|---|---|---|
 | model | nous | openai/gpt-6-astra | listed |
-| fallback_providers[0] | nous | google/gemini-4-argon | listed |
-| fallback_providers[1] | nous | deepseek/deepseek-v4.1-flash | listed |
-| fallback_providers[2] | nous | stepfun/step-3.7-flash:free | missing-from-catalog |
-| fallback_providers[3] | nous | reflection/beam-1.0-501b-a23b:free | missing-from-catalog |
-| fallback_providers[4] | nous | poolside/laguna-xs-2.1:free | missing-from-catalog |
-| fallback_providers[5] | nous | upstage/solar-pro4:free | missing-from-catalog |
-| fallback_providers[6] | nous | tencent/hy3:free | missing-from-catalog |
-| fallback_providers[7] | custom | qwen3:4b | local-not-checked |
-| auxiliary.vision | nous | ornith/ornith-1.5-122b:free | missing-from-catalog |
-| auxiliary.vision.fallback_chain[0] | nous | reflection/beam-1.0-501b-a23b:free | missing-from-catalog |
-| auxiliary.compression | nous | stepfun/step-3.7-flash:free | missing-from-catalog |
-| auxiliary.compression.fallback_chain[0] | nous | reflection/beam-1.0-501b-a23b:free | missing-from-catalog |
-| auxiliary.compression.fallback_chain[1] | nous | poolside/laguna-xs-2.1:free | missing-from-catalog |
-| auxiliary.review | nous | stepfun/step-3.7-flash:free | missing-from-catalog |
-| auxiliary.review.fallback_chain[0] | nous | reflection/beam-1.0-501b-a23b:free | missing-from-catalog |
-| auxiliary.review.fallback_chain[1] | nous | poolside/laguna-xs-2.1:free | missing-from-catalog |
-| auxiliary.title_generation | nous | stepfun/step-3.7-flash:free | missing-from-catalog |
-| auxiliary.title_generation.fallback_chain[0] | nous | reflection/beam-1.0-501b-a23b:free | missing-from-catalog |
-| auxiliary.title_generation.fallback_chain[1] | nous | poolside/laguna-xs-2.1:free | missing-from-catalog |
-| auxiliary.curator | nous | stepfun/step-3.7-flash:free | missing-from-catalog |
-| auxiliary.curator.fallback_chain[0] | nous | reflection/beam-1.0-501b-a23b:free | missing-from-catalog |
-| auxiliary.curator.fallback_chain[1] | nous | poolside/laguna-xs-2.1:free | missing-from-catalog |
-| auxiliary.background_review | nous | stepfun/step-3.7-flash:free | missing-from-catalog |
-| auxiliary.background_review.fallback_chain[0] | nous | reflection/beam-1.0-501b-a23b:free | missing-from-catalog |
-| auxiliary.background_review.fallback_chain[1] | nous | poolside/laguna-xs-2.1:free | missing-from-catalog |
-| auxiliary.moa_reference | nous | stepfun/step-3.7-flash:free | missing-from-catalog |
-| auxiliary.moa_reference.fallback_chain[0] | nous | reflection/beam-1.0-501b-a23b:free | missing-from-catalog |
-| auxiliary.session_search | nous | stepfun/step-3.7-flash:free | missing-from-catalog |
-| auxiliary.session_search.fallback_chain[0] | nous | reflection/beam-1.0-501b-a23b:free | missing-from-catalog |
-| auxiliary.session_search.fallback_chain[1] | nous | poolside/laguna-xs-2.1:free | missing-from-catalog |
-| auxiliary.web_extract | nous | stepfun/step-3.7-flash:free | missing-from-catalog |
-| auxiliary.web_extract.fallback_chain[0] | nous | reflection/beam-1.0-501b-a23b:free | missing-from-catalog |
-| auxiliary.web_extract.fallback_chain[1] | nous | poolside/laguna-xs-2.1:free | missing-from-catalog |
-| delegation | nous | openai/gpt-6-astra | listed |
+| fallback_providers[0] | xai-oauth | grok-4.7 | subscription-or-local-not-checked |
+| fallback_providers[1] | or-vault | nvidia/nemotron-3-ultra-550b-a55b:free | listed |
+| fallback_providers[2] | nous | upstage/solar-mini-4-5:free | listed |
+| fallback_providers[3] | or-vault | z-ai/glm-5.3:free | listed |
+| fallback_providers[4] | copilot | gpt-4.1 | subscription-or-local-not-checked |
+| fallback_providers[5] | xai-oauth | grok-4.20-0309-non-reasoning | subscription-or-local-not-checked |
+| fallback_providers[6] | custom | qwen3:4b | subscription-or-local-not-checked |
+| auxiliary.vision | xai-oauth | grok-4.20-0309-non-reasoning | subscription-or-local-not-checked |
+| auxiliary.vision.fallback_chain[0] | or-vault | nvidia/nemotron-3.5-super-vl:free | listed |
+| auxiliary.vision.fallback_chain[1] | copilot | gpt-4.1 | subscription-or-local-not-checked |
+| auxiliary.vision.fallback_chain[2] | copilot | gpt-4o | subscription-or-local-not-checked |
+| auxiliary.compression | nous | upstage/solar-mini-4-5:free | listed |
+| auxiliary.compression.fallback_chain[0] | xai-oauth | grok-4.20-0309-non-reasoning | subscription-or-local-not-checked |
+| auxiliary.compression.fallback_chain[1] | copilot | gpt-4o-mini | subscription-or-local-not-checked |
+| auxiliary.review | nous | upstage/solar-mini-4-5:free | listed |
+| auxiliary.review.fallback_chain[0] | xai-oauth | grok-4.7 | subscription-or-local-not-checked |
+| auxiliary.review.fallback_chain[1] | copilot | gpt-4.1 | subscription-or-local-not-checked |
+| auxiliary.title_generation | nous | upstage/solar-mini-4-5:free | listed |
+| auxiliary.title_generation.fallback_chain[0] | xai-oauth | grok-4.20-0309-non-reasoning | subscription-or-local-not-checked |
+| auxiliary.title_generation.fallback_chain[1] | copilot | gpt-4o-mini | subscription-or-local-not-checked |
+| auxiliary.curator | nous | upstage/solar-mini-4-5:free | listed |
+| auxiliary.curator.fallback_chain[0] | xai-oauth | grok-4.20-0309-non-reasoning | subscription-or-local-not-checked |
+| auxiliary.curator.fallback_chain[1] | copilot | gpt-4o-mini | subscription-or-local-not-checked |
+| auxiliary.background_review | nous | upstage/solar-mini-4-5:free | listed |
+| auxiliary.background_review.fallback_chain[0] | xai-oauth | grok-4.20-0309-non-reasoning | subscription-or-local-not-checked |
+| auxiliary.background_review.fallback_chain[1] | copilot | gpt-4o-mini | subscription-or-local-not-checked |
+| auxiliary.moa_reference | nous | upstage/solar-mini-4-5:free | listed |
+| auxiliary.moa_reference.fallback_chain[0] | xai-oauth | grok-4.7 | subscription-or-local-not-checked |
+| auxiliary.moa_reference.fallback_chain[1] | copilot | gpt-4.1 | subscription-or-local-not-checked |
+| auxiliary.session_search | nous | upstage/solar-mini-4-5:free | listed |
+| auxiliary.session_search.fallback_chain[0] | xai-oauth | grok-4.20-0309-non-reasoning | subscription-or-local-not-checked |
+| auxiliary.session_search.fallback_chain[1] | copilot | gpt-4o-mini | subscription-or-local-not-checked |
+| auxiliary.web_extract | nous | upstage/solar-mini-4-5:free | listed |
+| auxiliary.web_extract.fallback_chain[0] | xai-oauth | grok-4.20-0309-non-reasoning | subscription-or-local-not-checked |
+| auxiliary.web_extract.fallback_chain[1] | copilot | gpt-4o-mini | subscription-or-local-not-checked |
+| delegation | nous | upstage/solar-mini-4-5:free | listed |
+| delegation.fallback_providers[0] | or-vault | nvidia/nemotron-3-ultra-550b-a55b:free | listed |
+| delegation.fallback_providers[1] | xai-oauth | grok-4.7 | subscription-or-local-not-checked |
+| delegation.fallback_providers[2] | copilot | gpt-4.1 | subscription-or-local-not-checked |
 | moa.presets.cost_optimized.aggregator | nous | openai/gpt-6-astra | listed |
-| moa.presets.cost_optimized.reference_models[0] | nous | google/gemini-4-argon | listed |
-| moa.presets.cost_optimized.reference_models[1] | nous | deepseek/deepseek-v4.1-flash | listed |
-| moa.presets.cost_optimized.reference_models[2] | nous | stepfun/step-3.7-flash:free | missing-from-catalog |
-| moa.presets.cost_optimized.reference_models[3] | custom | qwen3:4b | local-not-checked |
-| moa.presets.hermes_free_first.aggregator | nous | stepfun/step-3.7-flash:free | missing-from-catalog |
-| moa.presets.hermes_free_first.reference_models[0] | nous | stepfun/step-3.7-flash:free | missing-from-catalog |
-| moa.presets.hermes_free_first.reference_models[1] | nous | upstage/solar-pro4:free | missing-from-catalog |
-| moa.presets.hermes_free_first.reference_models[2] | nous | poolside/laguna-xs-2.1:free | missing-from-catalog |
-| moa.presets.hermes_free_first.reference_models[3] | custom | qwen2.5:3b | local-not-checked |
-| moa.presets.local_only.aggregator | custom | qwen3:4b | local-not-checked |
-| moa.presets.local_only.reference_models[0] | custom | qwen3:4b | local-not-checked |
+| moa.presets.cost_optimized.reference_models[0] | xai-oauth | grok-4.7 | subscription-or-local-not-checked |
+| moa.presets.cost_optimized.reference_models[1] | nous | upstage/solar-mini-4-5:free | listed |
+| moa.presets.cost_optimized.reference_models[2] | copilot | gpt-4.1 | subscription-or-local-not-checked |
+| moa.presets.cost_optimized.reference_models[3] | custom | qwen3:4b | subscription-or-local-not-checked |
+| moa.presets.hermes_free_first.aggregator | nous | upstage/solar-mini-4-5:free | listed |
+| moa.presets.hermes_free_first.reference_models[0] | or-vault | nvidia/nemotron-3-ultra-550b-a55b:free | listed |
+| moa.presets.hermes_free_first.reference_models[1] | or-vault | z-ai/glm-5.3:free | listed |
+| moa.presets.hermes_free_first.reference_models[2] | xai-oauth | grok-4.20-0309-non-reasoning | subscription-or-local-not-checked |
+| moa.presets.hermes_free_first.reference_models[3] | custom | qwen2.5:3b | subscription-or-local-not-checked |
+| moa.presets.local_only.aggregator | custom | qwen3:4b | subscription-or-local-not-checked |
+| moa.presets.local_only.reference_models[0] | custom | qwen3:4b | subscription-or-local-not-checked |
