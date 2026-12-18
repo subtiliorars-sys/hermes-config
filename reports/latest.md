@@ -1,6 +1,6 @@
 # Model catalog audit
 
-Checked: 2026-12-18T05:35:09.895530+00:00
+Checked: 2026-12-18T05:38:40.164260+00:00
 
 Listing/pricing audit only; no inference calls, quality ranking, entitlement test or automatic routing changes.
 
